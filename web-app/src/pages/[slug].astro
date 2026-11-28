@@ -1,4 +1,5 @@
 ---
+import BaseLayout from '../layouts/BaseLayout.astro';
 import catalog from '../data/ink_catalog.json';
 
 export function getStaticPaths() {
@@ -9,7 +10,7 @@ export function getStaticPaths() {
 }
 
 const { item } = Astro.props;
-const AMAZON_TAG = 'godedi-20';
+const AMAZON_TAG = 'godedi20';
 const amazonOemUrl = `https://www.amazon.com/s?k=${encodeURIComponent(item.brand + ' ' + item.clean_code + ' genuine')}&tag=${AMAZON_TAG}`;
 const amazonCompUrl = `https://www.amazon.com/s?k=${encodeURIComponent(item.amazon_query)}&tag=${AMAZON_TAG}`;
 const related = catalog.filter((c) => c.brand === item.brand && c.slug !== item.slug).slice(0, 4);
@@ -37,51 +38,34 @@ const faqSchema = {
   ]
 };
 ---
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{item.full_name} Toner & Ink Replacement ({item.clean_code} Yield & Cost) | InkMatrix</title>
-  <meta name="description" content={`Exact replacement cartridge guide for ${item.full_name} (${item.oem_code}). Compare ${item.page_yield.toLocaleString()}-page ISO yield, OEM vs compatible cost per page (${item.comp_cpp_cents}¢), and chip compatibility.`} />
-  <link rel="canonical" href={`https://ink.godedi.net/${item.slug}/`} />
-  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+<BaseLayout
+  title={`${item.full_name} Toner & Ink Replacement (${item.clean_code} Yield & Cost) | InkMatrix`}
+  description={`Exact replacement cartridge guide for ${item.full_name} (${item.oem_code}). Compare ${item.page_yield.toLocaleString()}-page ISO yield, OEM vs compatible cost per page (${item.comp_cpp_cents}¢), and chip compatibility.`}
+  canonical={`https://ink.godedi.net/${item.slug}/`}
+  schema={faqSchema}
+>
   <style>
-    :root { --bg: #0b0f19; --card: #111827; --border: #1f2937; --text: #f3f4f6; --muted: #9ca3af; --accent: #38bdf8; --green: #22c55e; --amber: #f59e0b; }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
-    .wrap { max-width: 860px; margin: 0 auto; padding: 28px 20px 64px; }
-    header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 24px; }
-    header a { color: var(--text); text-decoration: none; font-weight: 700; }
-    nav a { color: var(--muted); font-size: 0.9rem; margin-left: 16px; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 28px 20px 20px; }
     .crumb { font-size: 0.85rem; color: var(--muted); margin-bottom: 12px; }
     .crumb a { color: var(--accent); text-decoration: none; }
-    h1 { font-size: clamp(1.5rem, 3vw, 2.05rem); margin: 0 0 12px; line-height: 1.25; }
-    .box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin: 20px 0; }
-    table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+    h1 { font-size: clamp(1.55rem, 3vw, 2.1rem); margin: 0 0 12px; line-height: 1.25; }
+    .box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin: 20px 0; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; margin-top: 8px; min-width: 540px; }
     th, td { text-align: left; padding: 12px 10px; border-bottom: 1px solid var(--border); font-size: 0.95rem; }
     th { color: var(--muted); font-weight: 600; }
-    .cta-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 22px 0; }
+    .cta-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; margin: 22px 0; }
     .btn { display: block; text-align: center; padding: 14px 16px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 0.96rem; }
     .btn-primary { background: var(--green); color: #052e16; }
+    .btn-primary:hover { filter: brightness(1.06); }
     .btn-secondary { background: #1e293b; color: var(--text); border: 1px solid #334155; }
+    .btn-secondary:hover { border-color: var(--accent); }
     .warn { border-left: 4px solid var(--amber); background: rgba(245, 158, 11, 0.08); padding: 14px 16px; border-radius: 8px; margin: 20px 0; }
     .rel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-top: 12px; }
     .rel-card { background: var(--card); border: 1px solid var(--border); padding: 14px; border-radius: 10px; text-decoration: none; color: var(--text); font-size: 0.9rem; }
     .rel-card:hover { border-color: var(--accent); }
-    footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.82rem; }
   </style>
-</head>
-<body>
-  <div class="wrap">
-    <header>
-      <a href="/">InkMatrix <span style="color:#38bdf8;">.godedi</span></a>
-      <nav>
-        <a href="/">Matrix</a>
-        <a href="/methodology/">Methodology</a>
-      </nav>
-    </header>
 
+  <div class="wrap">
     <div class="crumb"><a href="/">Home</a> / {item.brand} / {item.model}</div>
     <h1>{item.full_name} Toner & Ink Replacement Guide</h1>
     <p style="color:#9ca3af;">Verified OEM part numbers, ISO/IEC 5% coverage page yield, firmware chip status, and cost-per-page economics for the <strong>{item.full_name}</strong> ({item.tech}).</p>
@@ -145,10 +129,5 @@ const faqSchema = {
         </div>
       </section>
     )}
-
-    <footer>
-      Affiliate Disclosure: As an Amazon Associate, InkMatrix earns from qualifying purchases at zero extra cost to you. Page yields follow <a href="/methodology/" style="color:#38bdf8;">ISO/IEC 19752 & 24711</a> 5% coverage standards.
-    </footer>
   </div>
-</body>
-</html>
+</BaseLayout>
