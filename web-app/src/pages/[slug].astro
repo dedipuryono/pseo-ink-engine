@@ -10,7 +10,7 @@ export function getStaticPaths() {
 }
 
 const { item } = Astro.props;
-const AMAZON_TAG = 'godedi20';
+const AMAZON_TAG = 'godedi-20';
 const amazonOemUrl = `https://www.amazon.com/s?k=${encodeURIComponent(item.brand + ' ' + item.clean_code + ' genuine')}&tag=${AMAZON_TAG}`;
 const amazonCompUrl = `https://www.amazon.com/s?k=${encodeURIComponent(item.amazon_query)}&tag=${AMAZON_TAG}`;
 const related = catalog.filter((c) => c.brand === item.brand && c.slug !== item.slug).slice(0, 4);
