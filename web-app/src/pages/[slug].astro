@@ -39,8 +39,8 @@ const faqSchema = {
 };
 ---
 <BaseLayout
-  title={`${item.full_name} Toner & Ink Replacement (${item.clean_code} Yield & Cost) | InkMatrix`}
-  description={`Exact replacement cartridge guide for ${item.full_name} (${item.oem_code}). Compare ${item.page_yield.toLocaleString()}-page ISO yield, OEM vs compatible cost per page (${item.comp_cpp_cents}¢), and chip compatibility.`}
+  title={`${item.full_name} Toner & Ink Replacement (${item.clean_code} Compatibility & Yield) | InkMatrix`}
+  description={`Exact replacement cartridge guide for ${item.full_name} (${item.oem_code}). Verify ${item.page_yield.toLocaleString()}-page ISO yield, drum/maintenance specs, and firmware chip compatibility.`}
   canonical={`https://ink.godedi.net/${item.slug}/`}
   schema={faqSchema}
 >
@@ -50,15 +50,16 @@ const faqSchema = {
     .crumb a { color: var(--accent); text-decoration: none; }
     h1 { font-size: clamp(1.55rem, 3vw, 2.1rem); margin: 0 0 12px; line-height: 1.25; }
     .box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin: 20px 0; overflow-x: auto; }
-    table { width: 100%; border-collapse: collapse; margin-top: 8px; min-width: 540px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 8px; min-width: 520px; }
     th, td { text-align: left; padding: 12px 10px; border-bottom: 1px solid var(--border); font-size: 0.95rem; }
     th { color: var(--muted); font-weight: 600; }
-    .cta-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; margin: 22px 0; }
+    .cta-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; margin: 22px 0 8px; }
     .btn { display: block; text-align: center; padding: 14px 16px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 0.96rem; }
     .btn-primary { background: var(--green); color: #052e16; }
     .btn-primary:hover { filter: brightness(1.06); }
     .btn-secondary { background: #1e293b; color: var(--text); border: 1px solid #334155; }
     .btn-secondary:hover { border-color: var(--accent); }
+    .link-note { text-align: center; font-size: 0.78rem; color: var(--muted); margin: 0 0 20px; }
     .warn { border-left: 4px solid var(--amber); background: rgba(245, 158, 11, 0.08); padding: 14px 16px; border-radius: 8px; margin: 20px 0; }
     .rel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-top: 12px; }
     .rel-card { background: var(--card); border: 1px solid var(--border); padding: 14px; border-radius: 10px; text-decoration: none; color: var(--text); font-size: 0.9rem; }
@@ -68,34 +69,31 @@ const faqSchema = {
   <div class="wrap">
     <div class="crumb"><a href="/">Home</a> / {item.brand} / {item.model}</div>
     <h1>{item.full_name} Toner & Ink Replacement Guide</h1>
-    <p style="color:#9ca3af;">Verified OEM part numbers, ISO/IEC 5% coverage page yield, firmware chip status, and cost-per-page economics for the <strong>{item.full_name}</strong> ({item.tech}).</p>
+    <p style="color:#9ca3af;">Verified OEM part numbers, ISO/IEC 5% coverage page yield, firmware chip status, and supply options for the <strong>{item.full_name}</strong> ({item.tech}).</p>
 
     <div class="box">
-      <h2 style="margin-top:0;font-size:1.15rem;">Quick Specification & Cost-Per-Page Breakdown</h2>
+      <h2 style="margin-top:0;font-size:1.15rem;">Cartridge Specification & Yield Comparison</h2>
       <table>
         <thead>
           <tr>
             <th>Supply Tier</th>
             <th>Cartridge Code</th>
-            <th>Rated Yield</th>
-            <th>Est. Price</th>
-            <th>Cost / Page</th>
+            <th>Rated ISO Yield</th>
+            <th>Cost Efficiency</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td><strong>Certified Compatible</strong></td>
+            <td><strong>Third-Party Compatible</strong></td>
             <td>{item.clean_code} (Chipped)</td>
             <td>{item.page_yield.toLocaleString()} pages</td>
-            <td>${item.comp_price.toFixed(2)}</td>
-            <td style="color:#22c55e;font-weight:700;">{item.comp_cpp_cents}¢ / page</td>
+            <td style="color:#22c55e;font-weight:700;">Budget High-Efficiency Tier</td>
           </tr>
           <tr>
             <td><strong>Original {item.brand} OEM</strong></td>
             <td>{item.oem_code}</td>
             <td>{item.page_yield.toLocaleString()} pages</td>
-            <td>${item.oem_price.toFixed(2)}</td>
-            <td>{item.oem_cpp_cents}¢ / page</td>
+            <td>Factory OEM Standard</td>
           </tr>
         </tbody>
       </table>
@@ -104,12 +102,13 @@ const faqSchema = {
 
     <div class="cta-row">
       <a class="btn btn-primary" href={amazonCompUrl} target="_blank" rel="nofollow sponsored noopener">
-        Check Compatible {item.clean_code} Deals on Amazon (Save ~{item.savings_pct}%) →
+        Check Compatible {item.clean_code} Options on Amazon →
       </a>
       <a class="btn btn-secondary" href={amazonOemUrl} target="_blank" rel="nofollow sponsored noopener">
         Check Genuine {item.brand} {item.clean_code} OEM →
       </a>
     </div>
+    <p class="link-note">Paid affiliate links — as an Amazon Associate, InkMatrix earns from qualifying purchases.</p>
 
     <div class="warn">
       <strong>Firmware & Chip Compatibility Advisory:</strong><br />
@@ -123,7 +122,7 @@ const faqSchema = {
           {related.map((r) => (
             <a class="rel-card" href={`/${r.slug}/`}>
               <strong>{r.full_name}</strong><br />
-              <span style="color:#9ca3af;font-size:0.82rem;">{r.clean_code} • {r.comp_cpp_cents}¢/pg</span>
+              <span style="color:#9ca3af;font-size:0.82rem;">{r.clean_code} • {r.page_yield.toLocaleString()} pgs</span>
             </a>
           ))}
         </div>

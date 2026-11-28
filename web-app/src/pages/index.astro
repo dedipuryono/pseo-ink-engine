@@ -5,8 +5,8 @@ import catalog from '../data/ink_catalog.json';
 const brands = [...new Set(catalog.map((c) => c.brand))];
 ---
 <BaseLayout
-  title="Printer Ink & Toner Compatibility Matrix (2026 Cost-Per-Page Guide) | InkMatrix"
-  description="Verify exact OEM cartridge numbers, ISO page yields, firmware chip locks, and cost-per-page math for Brother, HP, Canon, and Epson printers."
+  title="Printer Ink & Toner Compatibility Matrix (2026 ISO Yield Guide) | InkMatrix"
+  description="Verify exact OEM cartridge numbers, ISO page yields, firmware chip locks, and cartridge tier comparisons for Brother, HP, Canon, and Epson printers."
   canonical="https://ink.godedi.net/"
 >
   <style>
@@ -72,13 +72,13 @@ const brands = [...new Set(catalog.map((c) => c.brand))];
       align-items: center;
       font-size: 0.84rem;
     }
-    .save { color: var(--green); font-weight: 700; }
+    .yield-tag { color: var(--green); font-weight: 600; }
     .cta-cue { color: var(--accent); font-weight: 600; }
   </style>
 
   <div class="wrap">
     <h1>Printer Ink & Toner Replacement Matrix</h1>
-    <p class="sub">Click any printer below to view exact OEM part numbers, ISO/IEC 5% coverage page yield, firmware chip warnings, and direct Amazon supply comparisons across {brands.join(', ')} models.</p>
+    <p class="sub">Select any printer below to verify exact OEM cartridge numbers, ISO/IEC 5% coverage page yields, firmware chip advisories, and replacement options across {brands.join(', ')} models.</p>
 
     <div class="controls">
       <input id="q" class="search-box" type="search" placeholder="Search printer model or cartridge number (e.g., HL-L2350DW, TN760, 58X, 962XL, EcoTank)..." />
@@ -101,11 +101,11 @@ const brands = [...new Set(catalog.map((c) => c.brand))];
           <div>
             <span class="badge">{item.brand} • {item.tech}</span>
             <div class="title">{item.full_name}</div>
-            <p class="meta">Cartridge: <strong>{item.clean_code}</strong> • {item.page_yield.toLocaleString()} pages</p>
+            <p class="meta">Cartridge: <strong>{item.clean_code}</strong> • {item.tech}</p>
           </div>
           <div class="card-foot">
-            <span class="save">CPP: {item.comp_cpp_cents}¢/pg (Save ~{item.savings_pct}%)</span>
-            <span class="cta-cue">Specs & Deals →</span>
+            <span class="yield-tag">ISO Yield: {item.page_yield.toLocaleString()} pgs</span>
+            <span class="cta-cue">View Specs →</span>
           </div>
         </a>
       ))}
