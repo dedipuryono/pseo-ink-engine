@@ -1,0 +1,71 @@
+---
+import catalog from '../data/ink_catalog.json';
+const brands = [...new Set(catalog.map((c) => c.brand))];
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Printer Ink & Toner Compatibility Matrix (2026 Cost-Per-Page Guide) | InkMatrix</title>
+  <meta name="description" content="Verify exact OEM cartridge numbers, ISO page yields, firmware chip locks, and cost-per-page math for Brother, HP, Canon, and Epson printers." />
+  <link rel="canonical" href="https://ink.godedi.net/" />
+  <style>
+    :root { --bg: #0b0f19; --card: #111827; --border: #1f2937; --text: #f3f4f6; --muted: #9ca3af; --accent: #38bdf8; --green: #22c55e; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 28px 20px 60px; }
+    header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 28px; }
+    header a { color: var(--text); text-decoration: none; font-weight: 700; font-size: 1.15rem; }
+    nav a { color: var(--muted); font-size: 0.92rem; margin-left: 18px; font-weight: 500; }
+    nav a:hover { color: var(--accent); }
+    h1 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0 0 10px; line-height: 1.25; }
+    .sub { color: var(--muted); max-width: 720px; margin: 0 0 24px; }
+    .search-box { width: 100%; padding: 14px 16px; border-radius: 10px; border: 1px solid var(--border); background: var(--card); color: var(--text); font-size: 1rem; margin-bottom: 24px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+    .card { display: block; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; text-decoration: none; color: inherit; transition: border-color .15s; }
+    .card:hover { border-color: var(--accent); }
+    .badge { display: inline-block; font-size: 0.75rem; padding: 3px 8px; border-radius: 6px; background: #1e293b; color: var(--accent); font-weight: 600; margin-bottom: 8px; }
+    .title { font-size: 1.08rem; font-weight: 700; margin: 0 0 6px; }
+    .meta { font-size: 0.88rem; color: var(--muted); margin: 0; }
+    .save { color: var(--green); font-weight: 600; font-size: 0.85rem; margin-top: 10px; display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a href="/">InkMatrix <span style="color:#38bdf8;">.godedi</span></a>
+      <nav>
+        <a href="/">All Printers ({catalog.length})</a>
+        <a href="/methodology/">ISO Yield Methodology</a>
+      </nav>
+    </header>
+
+    <h1>Printer Ink & Toner Replacement Matrix</h1>
+    <p class="sub">Deterministic cartridge compatibility, ISO/IEC page yield verification, firmware lock warnings, and real cost-per-page comparisons across {brands.join(', ')} printers.</p>
+
+    <input id="q" class="search-box" type="search" placeholder="Filter by printer model or cartridge number (e.g., HL-L2350DW, TN760, 58X, 962XL, EcoTank)..." />
+
+    <div class="grid" id="list">
+      {catalog.map((item) => (
+        <a class="card" href={`/${item.slug}/`} data-search={`${item.full_name} ${item.oem_code} ${item.tech}`.toLowerCase()}>
+          <span class="badge">{item.brand} • {item.tech}</span>
+          <div class="title">{item.full_name}</div>
+          <p class="meta">Cartridge: <strong>{item.clean_code}</strong> • {item.page_yield.toLocaleString()} pages</p>
+          <span class="save">Compatible CPP: {item.comp_cpp_cents}¢/page (Save ~{item.savings_pct}%)</span>
+        </a>
+      ))}
+    </div>
+  </div>
+  <script>
+    const input = document.getElementById('q');
+    const cards = Array.from(document.querySelectorAll('.card'));
+    input?.addEventListener('input', () => {
+      const term = input.value.trim().toLowerCase();
+      cards.forEach((c) => {
+        c.style.display = !term || c.dataset.search.includes(term) ? 'block' : 'none';
+      });
+    });
+  </script>
+</body>
+</html>

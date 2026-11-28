@@ -1,0 +1,35 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ISO Page Yield & Cost-Per-Page Calculation Methodology | InkMatrix</title>
+  <meta name="description" content="How InkMatrix calculates deterministic printer cost-per-page using ISO/IEC 19752 monochrome and ISO/IEC 24711 color yield standards." />
+  <link rel="canonical" href="https://ink.godedi.net/methodology/" />
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0b0f19; color: #f3f4f6; line-height: 1.7; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 32px 20px 60px; }
+    a { color: #38bdf8; }
+    .card { background: #111827; border: 1px solid #1f2937; border-radius: 12px; padding: 20px; margin: 20px 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p><a href="/">← Back to Printer Matrix</a></p>
+    <h1>ISO Yield & Cost-Per-Page Methodology</h1>
+    <p>Every cartridge benchmark published on <strong>ink.godedi.net</strong> is computed deterministically from manufacturer-declared ISO/IEC test yields rather than subjective estimates.</p>
+    <div class="card">
+      <h2 style="margin-top:0;">1. Standardized Coverage Testing</h2>
+      <ul>
+        <li><strong>ISO/IEC 19752:</strong> Governs monochrome laser toner cartridge yields using a standardized single-page letter document at ~5% toner coverage.</li>
+        <li><strong>ISO/IEC 19798 & 24711:</strong> Govern color laser and color inkjet yields across a standardized 5-page suite (Cyan, Magenta, Yellow, Black).</li>
+      </ul>
+      <h2>2. Cost-Per-Page (CPP) Formula</h2>
+      <p><code>Cost Per Page (¢) = (Cartridge Street Price ÷ Rated ISO Page Yield) × 100</code></p>
+      <p>Real-world yields vary when printing dense graphics, duplex photos, or running frequent printhead cleaning cycles.</p>
+    </div>
+  </div>
+</body>
+</html>
