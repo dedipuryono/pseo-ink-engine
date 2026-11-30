@@ -15,7 +15,17 @@
     "comp_cpp_cents": 0.45,
     "savings_pct": 66,
     "advisory": "Separate drum & toner design; firmware updates rarely block third-party TN760 chips.",
-    "amazon_query": "Brother TN760 HL-L2350DW replacement"
+    "amazon_query": "Brother TN760 HL-L2350DW replacement",
+    "chip_status_short": "Smart Chip / Firmware Check",
+    "chip_advisory": "Disable automatic printer firmware updates and select 'With Chip' replacements to prevent cartridge lockout.",
+    "drum_replacement_rule": "Separate consumable unit (DR730 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN760) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother HL-L2350DW uses TN760 (High-Yield) / TN730 (Standard) (Monochrome Laser) rated at approximately 3,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Disable automatic printer firmware updates and select 'With Chip' replacements to prevent cartridge lockout. Separate drum & toner design; firmware updates rarely block third-party TN760 chips.",
+    "faq_drum": "Drum/Printhead architecture for the Brother HL-L2350DW: DR730 Drum Unit. Separate consumable unit (DR730 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN760 cycle on the Brother HL-L2350DW delivers up to 3,000 pages. Always choose the High-Yield (TN760) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-hl-l2370dw-toner-ink-replacement",
@@ -33,7 +43,17 @@
     "comp_cpp_cents": 0.45,
     "savings_pct": 66,
     "advisory": "Supports Ethernet + Wi-Fi; third-party TN760 cartridges work out of the box with accurate toner gauge.",
-    "amazon_query": "Brother TN760 HL-L2370DW replacement"
+    "amazon_query": "Brother TN760 HL-L2370DW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR730 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN760) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother HL-L2370DW uses TN760 (High-Yield) / TN730 (Standard) (Monochrome Laser) rated at approximately 3,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Supports Ethernet + Wi-Fi; third-party TN760 cartridges work out of the box with accurate toner gauge.",
+    "faq_drum": "Drum/Printhead architecture for the Brother HL-L2370DW: DR730 Drum Unit. Separate consumable unit (DR730 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN760 cycle on the Brother HL-L2370DW delivers up to 3,000 pages. Always choose the High-Yield (TN760) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-hl-l2395dw-toner-ink-replacement",
@@ -51,7 +71,17 @@
     "comp_cpp_cents": 0.45,
     "savings_pct": 66,
     "advisory": "Flatbed scanner laser unit; reset toner gear manually if generic cartridge triggers 'Replace Toner' early.",
-    "amazon_query": "Brother TN760 HL-L2395DW replacement"
+    "amazon_query": "Brother TN760 HL-L2395DW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR730 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN760) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother HL-L2395DW uses TN760 (High-Yield) / TN730 (Standard) (Monochrome Laser) rated at approximately 3,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Flatbed scanner laser unit; reset toner gear manually if generic cartridge triggers 'Replace Toner' early.",
+    "faq_drum": "Drum/Printhead architecture for the Brother HL-L2395DW: DR730 Drum Unit. Separate consumable unit (DR730 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN760 cycle on the Brother HL-L2395DW delivers up to 3,000 pages. Always choose the High-Yield (TN760) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-mfc-l2710dw-toner-ink-replacement",
@@ -69,7 +99,17 @@
     "comp_cpp_cents": 0.45,
     "savings_pct": 66,
     "advisory": "High-volume home office AIO; DR730 drum lasts 12,000 pages (4 toner cycles) before replacement.",
-    "amazon_query": "Brother TN760 MFC-L2710DW replacement"
+    "amazon_query": "Brother TN760 MFC-L2710DW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR730 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN760) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother MFC-L2710DW uses TN760 (High-Yield) / TN730 (Standard) (Monochrome Laser) rated at approximately 3,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. High-volume home office AIO; DR730 drum lasts 12,000 pages (4 toner cycles) before replacement.",
+    "faq_drum": "Drum/Printhead architecture for the Brother MFC-L2710DW: DR730 Drum Unit. Separate consumable unit (DR730 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN760 cycle on the Brother MFC-L2710DW delivers up to 3,000 pages. Always choose the High-Yield (TN760) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-mfc-l2750dw-toner-ink-replacement",
@@ -87,7 +127,17 @@
     "comp_cpp_cents": 0.45,
     "savings_pct": 66,
     "advisory": "Duplex ADF workhorse; compatible TN760 2-packs cut cost per page below $0.005.",
-    "amazon_query": "Brother TN760 MFC-L2750DW replacement"
+    "amazon_query": "Brother TN760 MFC-L2750DW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR730 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN760) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother MFC-L2750DW uses TN760 (High-Yield) / TN730 (Standard) (Monochrome Laser) rated at approximately 3,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Duplex ADF workhorse; compatible TN760 2-packs cut cost per page below $0.005.",
+    "faq_drum": "Drum/Printhead architecture for the Brother MFC-L2750DW: DR730 Drum Unit. Separate consumable unit (DR730 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN760 cycle on the Brother MFC-L2750DW delivers up to 3,000 pages. Always choose the High-Yield (TN760) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-dcp-l2550dw-toner-ink-replacement",
@@ -105,7 +155,17 @@
     "comp_cpp_cents": 0.45,
     "savings_pct": 66,
     "advisory": "Uses identical TN760/DR730 consumables as HL-L2350DW; zero chip-lock issues reported.",
-    "amazon_query": "Brother TN760 DCP-L2550DW replacement"
+    "amazon_query": "Brother TN760 DCP-L2550DW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR730 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN760) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother DCP-L2550DW uses TN760 (High-Yield) / TN730 (Standard) (Monochrome Laser) rated at approximately 3,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Uses identical TN760/DR730 consumables as HL-L2350DW; zero chip-lock issues reported.",
+    "faq_drum": "Drum/Printhead architecture for the Brother DCP-L2550DW: DR730 Drum Unit. Separate consumable unit (DR730 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN760 cycle on the Brother DCP-L2550DW delivers up to 3,000 pages. Always choose the High-Yield (TN760) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-hl-l2460dw-toner-ink-replacement",
@@ -123,7 +183,17 @@
     "comp_cpp_cents": 0.57,
     "savings_pct": 62,
     "advisory": "2024+ generation Brother compact laser; ensure compatible TN830XL explicitly states 'With IC Chip'.",
-    "amazon_query": "Brother TN830XL HL-L2460DW replacement"
+    "amazon_query": "Brother TN830XL HL-L2460DW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR830 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN830XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother HL-L2460DW uses TN830XL (High-Yield) / TN830 (Standard) (Monochrome Laser) rated at approximately 3,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. 2024+ generation Brother compact laser; ensure compatible TN830XL explicitly states 'With IC Chip'.",
+    "faq_drum": "Drum/Printhead architecture for the Brother HL-L2460DW: DR830 Drum Unit. Separate consumable unit (DR830 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN830XL cycle on the Brother HL-L2460DW delivers up to 3,000 pages. Always choose the High-Yield (TN830XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-mfc-l2820dw-toner-ink-replacement",
@@ -141,7 +211,17 @@
     "comp_cpp_cents": 0.57,
     "savings_pct": 62,
     "advisory": "Requires chipped TN830XL cartridges; disable automatic firmware updates in Web Based Management.",
-    "amazon_query": "Brother TN830XL MFC-L2820DW replacement"
+    "amazon_query": "Brother TN830XL MFC-L2820DW replacement",
+    "chip_status_short": "Smart Chip / Firmware Check",
+    "chip_advisory": "Disable automatic printer firmware updates and select 'With Chip' replacements to prevent cartridge lockout.",
+    "drum_replacement_rule": "Separate consumable unit (DR830 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN830XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother MFC-L2820DW uses TN830XL (High-Yield) / TN830 (Standard) (Monochrome Laser) rated at approximately 3,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Disable automatic printer firmware updates and select 'With Chip' replacements to prevent cartridge lockout. Requires chipped TN830XL cartridges; disable automatic firmware updates in Web Based Management.",
+    "faq_drum": "Drum/Printhead architecture for the Brother MFC-L2820DW: DR830 Drum Unit. Separate consumable unit (DR830 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN830XL cycle on the Brother MFC-L2820DW delivers up to 3,000 pages. Always choose the High-Yield (TN830XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-hl-l3270cdw-toner-ink-replacement",
@@ -159,7 +239,17 @@
     "comp_cpp_cents": 0.73,
     "savings_pct": 74,
     "advisory": "4-color LED laser; TN227 high-yield delivers 3,000 black / 2,300 color pages vs 1,400 on TN223.",
-    "amazon_query": "Brother TN227BK/C/M/Y HL-L3270CDW replacement"
+    "amazon_query": "Brother TN227BK/C/M/Y HL-L3270CDW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR223CL Drum Set) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN227BK/C/M/Y) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother HL-L3270CDW uses TN227BK/C/M/Y (High-Yield) / TN223 (Color Laser) rated at approximately 3,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. 4-color LED laser; TN227 high-yield delivers 3,000 black / 2,300 color pages vs 1,400 on TN223.",
+    "faq_drum": "Drum/Printhead architecture for the Brother HL-L3270CDW: DR223CL Drum Set. Separate consumable unit (DR223CL Drum Set) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN227BK/C/M/Y cycle on the Brother HL-L3270CDW delivers up to 3,000 pages. Always choose the High-Yield (TN227BK/C/M/Y) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-mfc-l3770cdw-toner-ink-replacement",
@@ -177,7 +267,17 @@
     "comp_cpp_cents": 0.73,
     "savings_pct": 74,
     "advisory": "Buying a 4-pack compatible TN227 set saves over $220 compared to full OEM CMYK replacement.",
-    "amazon_query": "Brother TN227BK/C/M/Y MFC-L3770CDW replacement"
+    "amazon_query": "Brother TN227BK/C/M/Y MFC-L3770CDW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR223CL Drum Set) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN227BK/C/M/Y) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother MFC-L3770CDW uses TN227BK/C/M/Y (High-Yield) / TN223 (Color Laser) rated at approximately 3,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Buying a 4-pack compatible TN227 set saves over $220 compared to full OEM CMYK replacement.",
+    "faq_drum": "Drum/Printhead architecture for the Brother MFC-L3770CDW: DR223CL Drum Set. Separate consumable unit (DR223CL Drum Set) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN227BK/C/M/Y cycle on the Brother MFC-L3770CDW delivers up to 3,000 pages. Always choose the High-Yield (TN227BK/C/M/Y) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-hl-l8360cdw-toner-ink-replacement",
@@ -195,7 +295,17 @@
     "comp_cpp_cents": 0.38,
     "savings_pct": 81,
     "advisory": "Enterprise color laser; TN436 yields 6,500 pages per cartridge for ultra-low office CPP.",
-    "amazon_query": "Brother TN436 HL-L8360CDW replacement"
+    "amazon_query": "Brother TN436 HL-L8360CDW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR431CL Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN436) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother HL-L8360CDW uses TN436 (Super High-Yield) / TN433 (Color Laser) rated at approximately 6,500 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Enterprise color laser; TN436 yields 6,500 pages per cartridge for ultra-low office CPP.",
+    "faq_drum": "Drum/Printhead architecture for the Brother HL-L8360CDW: DR431CL Drum Unit. Separate consumable unit (DR431CL Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN436 cycle on the Brother HL-L8360CDW delivers up to 6,500 pages. Always choose the High-Yield (TN436) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-mfc-j1010dw-toner-ink-replacement",
@@ -213,7 +323,17 @@
     "comp_cpp_cents": 2.0,
     "savings_pct": 67,
     "advisory": "Compact INKvestment entry model; LC401XL doubles page yield over standard LC401 cartridges.",
-    "amazon_query": "Brother LC401XL MFC-J1010DW replacement"
+    "amazon_query": "Brother LC401XL MFC-J1010DW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "All-in-one cartridge design; imaging drum is replaced automatically with every new toner",
+    "yield_tip": "Always choose the High-Yield (LC401XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Remove orange plastic nozzle cap and pull vent tape completely off before snapping cartridge into the carriage until it clicks.",
+    "checklist_summary": "1. Open cartridge access door \u2192 2. Wait for carriage to center \u2192 3. Press release tab on empty cartridge \u2192 4. Unseal new cartridge vent \u2192 5. Snap in and run nozzle alignment.",
+    "faq_cartridge": "The Brother MFC-J1010DW uses LC401XL (High-Yield) / LC401 (Color Inkjet) rated at approximately 500 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Compact INKvestment entry model; LC401XL doubles page yield over standard LC401 cartridges.",
+    "faq_drum": "Drum/Printhead architecture for the Brother MFC-J1010DW: Integrated Printhead. All-in-one cartridge design; imaging drum is replaced automatically with every new toner.",
+    "faq_yield": "A standard LC401XL cycle on the Brother MFC-J1010DW delivers up to 500 pages. Always choose the High-Yield (LC401XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-mfc-j4335dw-toner-ink-replacement",
@@ -231,7 +351,17 @@
     "comp_cpp_cents": 0.25,
     "savings_pct": 73,
     "advisory": "INKvestment Tank system; LC406XL black delivers up to 6,000 pages\u2014rivaling laser economy.",
-    "amazon_query": "Brother LC406XL MFC-J4335DW replacement"
+    "amazon_query": "Brother LC406XL MFC-J4335DW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "All-in-one cartridge design; imaging drum is replaced automatically with every new toner",
+    "yield_tip": "Always choose the High-Yield (LC406XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Remove orange plastic nozzle cap and pull vent tape completely off before snapping cartridge into the carriage until it clicks.",
+    "checklist_summary": "1. Open cartridge access door \u2192 2. Wait for carriage to center \u2192 3. Press release tab on empty cartridge \u2192 4. Unseal new cartridge vent \u2192 5. Snap in and run nozzle alignment.",
+    "faq_cartridge": "The Brother MFC-J4335DW uses LC406XL (Super High-Yield) / LC406 (Color Inkjet) rated at approximately 6,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. INKvestment Tank system; LC406XL black delivers up to 6,000 pages\u2014rivaling laser economy.",
+    "faq_drum": "Drum/Printhead architecture for the Brother MFC-J4335DW: Integrated Printhead. All-in-one cartridge design; imaging drum is replaced automatically with every new toner.",
+    "faq_yield": "A standard LC406XL cycle on the Brother MFC-J4335DW delivers up to 6,000 pages. Always choose the High-Yield (LC406XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "hp-laserjet-pro-m404dn-toner-ink-replacement",
@@ -249,7 +379,17 @@
     "comp_cpp_cents": 0.35,
     "savings_pct": 77,
     "advisory": "HP Dynamic Security active: buy 'With Chip' 58X compatibles or swap the OEM chip onto no-chip shells.",
-    "amazon_query": "HP 58X LaserJet Pro M404dn replacement"
+    "amazon_query": "HP 58X LaserJet Pro M404dn replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "All-in-one cartridge design; imaging drum is replaced automatically with every new toner",
+    "yield_tip": "Always choose the High-Yield (58X) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The HP LaserJet Pro M404dn uses 58X (CF258X High-Yield) / 58A (CF258A) (Monochrome Laser) rated at approximately 10,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. HP Dynamic Security active: buy 'With Chip' 58X compatibles or swap the OEM chip onto no-chip shells.",
+    "faq_drum": "Drum/Printhead architecture for the HP LaserJet Pro M404dn: Integrated Imaging Drum. All-in-one cartridge design; imaging drum is replaced automatically with every new toner.",
+    "faq_yield": "A standard 58X cycle on the HP LaserJet Pro M404dn delivers up to 10,000 pages. Always choose the High-Yield (58X) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "hp-laserjet-pro-mfp-m428fdw-toner-ink-replacement",
@@ -267,7 +407,17 @@
     "comp_cpp_cents": 0.35,
     "savings_pct": 77,
     "advisory": "Disable HP Cartridge Protection & auto-firmware updates before installing third-party 58X toner.",
-    "amazon_query": "HP 58X LaserJet Pro MFP M428fdw replacement"
+    "amazon_query": "HP 58X LaserJet Pro MFP M428fdw replacement",
+    "chip_status_short": "Smart Chip / Firmware Check",
+    "chip_advisory": "Disable automatic printer firmware updates and select 'With Chip' replacements to prevent cartridge lockout.",
+    "drum_replacement_rule": "All-in-one cartridge design; imaging drum is replaced automatically with every new toner",
+    "yield_tip": "Always choose the High-Yield (58X) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The HP LaserJet Pro MFP M428fdw uses 58X (CF258X High-Yield) / 58A (CF258A) (Monochrome Laser) rated at approximately 10,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Disable automatic printer firmware updates and select 'With Chip' replacements to prevent cartridge lockout. Disable HP Cartridge Protection & auto-firmware updates before installing third-party 58X toner.",
+    "faq_drum": "Drum/Printhead architecture for the HP LaserJet Pro MFP M428fdw: Integrated Imaging Drum. All-in-one cartridge design; imaging drum is replaced automatically with every new toner.",
+    "faq_yield": "A standard 58X cycle on the HP LaserJet Pro MFP M428fdw delivers up to 10,000 pages. Always choose the High-Yield (58X) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "hp-laserjet-pro-4001n-toner-ink-replacement",
@@ -285,7 +435,17 @@
     "comp_cpp_cents": 0.41,
     "savings_pct": 75,
     "advisory": "Avoid 'e' HP+ models if using third-party toner; standard 4001n accepts chipped 148X replacements.",
-    "amazon_query": "HP 148X LaserJet Pro 4001n replacement"
+    "amazon_query": "HP 148X LaserJet Pro 4001n replacement",
+    "chip_status_short": "Smart Chip / Firmware Check",
+    "chip_advisory": "Disable automatic printer firmware updates and select 'With Chip' replacements to prevent cartridge lockout.",
+    "drum_replacement_rule": "All-in-one cartridge design; imaging drum is replaced automatically with every new toner",
+    "yield_tip": "Always choose the High-Yield (148X) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The HP LaserJet Pro 4001n uses 148X (W1480X High-Yield) / 148A (W1480A) (Monochrome Laser) rated at approximately 9,500 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Disable automatic printer firmware updates and select 'With Chip' replacements to prevent cartridge lockout. Avoid 'e' HP+ models if using third-party toner; standard 4001n accepts chipped 148X replacements.",
+    "faq_drum": "Drum/Printhead architecture for the HP LaserJet Pro 4001n: Integrated Imaging Drum. All-in-one cartridge design; imaging drum is replaced automatically with every new toner.",
+    "faq_yield": "A standard 148X cycle on the HP LaserJet Pro 4001n delivers up to 9,500 pages. Always choose the High-Yield (148X) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "hp-laserjet-pro-mfp-4101fdw-toner-ink-replacement",
@@ -303,7 +463,17 @@
     "comp_cpp_cents": 0.41,
     "savings_pct": 75,
     "advisory": "High-speed office MFP; 148X yields 9,500 pages vs 2,900 on standard 148A.",
-    "amazon_query": "HP 148X LaserJet Pro MFP 4101fdw replacement"
+    "amazon_query": "HP 148X LaserJet Pro MFP 4101fdw replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "All-in-one cartridge design; imaging drum is replaced automatically with every new toner",
+    "yield_tip": "Always choose the High-Yield (148X) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The HP LaserJet Pro MFP 4101fdw uses 148X (W1480X High-Yield) / 148A (W1480A) (Monochrome Laser) rated at approximately 9,500 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. High-speed office MFP; 148X yields 9,500 pages vs 2,900 on standard 148A.",
+    "faq_drum": "Drum/Printhead architecture for the HP LaserJet Pro MFP 4101fdw: Integrated Imaging Drum. All-in-one cartridge design; imaging drum is replaced automatically with every new toner.",
+    "faq_yield": "A standard 148X cycle on the HP LaserJet Pro MFP 4101fdw delivers up to 9,500 pages. Always choose the High-Yield (148X) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "hp-color-laserjet-pro-m255dw-toner-ink-replacement",
@@ -321,7 +491,17 @@
     "comp_cpp_cents": 0.86,
     "savings_pct": 73,
     "advisory": "Strictly choose 'With Chip' 206X sets; chip-less replacements require delicate OEM chip transfer.",
-    "amazon_query": "HP 206X Color LaserJet Pro M255dw replacement"
+    "amazon_query": "HP 206X Color LaserJet Pro M255dw replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "All-in-one cartridge design; imaging drum is replaced automatically with every new toner",
+    "yield_tip": "Always choose the High-Yield (206X) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The HP Color LaserJet Pro M255dw uses 206X (W2110X High-Yield) / 206A (Color Laser) rated at approximately 3,150 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Strictly choose 'With Chip' 206X sets; chip-less replacements require delicate OEM chip transfer.",
+    "faq_drum": "Drum/Printhead architecture for the HP Color LaserJet Pro M255dw: Integrated Imaging Drum. All-in-one cartridge design; imaging drum is replaced automatically with every new toner.",
+    "faq_yield": "A standard 206X cycle on the HP Color LaserJet Pro M255dw delivers up to 3,150 pages. Always choose the High-Yield (206X) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "hp-color-laserjet-pro-mfp-m283fdw-toner-ink-replacement",
@@ -339,7 +519,17 @@
     "comp_cpp_cents": 0.86,
     "savings_pct": 73,
     "advisory": "Popular SMB color laser; 206X yields 3,150 black and 2,450 color pages per cartridge.",
-    "amazon_query": "HP 206X Color LaserJet Pro MFP M283fdw replacement"
+    "amazon_query": "HP 206X Color LaserJet Pro MFP M283fdw replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "All-in-one cartridge design; imaging drum is replaced automatically with every new toner",
+    "yield_tip": "Always choose the High-Yield (206X) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The HP Color LaserJet Pro MFP M283fdw uses 206X (W2110X High-Yield) / 206A (Color Laser) rated at approximately 3,150 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Popular SMB color laser; 206X yields 3,150 black and 2,450 color pages per cartridge.",
+    "faq_drum": "Drum/Printhead architecture for the HP Color LaserJet Pro MFP M283fdw: Integrated Imaging Drum. All-in-one cartridge design; imaging drum is replaced automatically with every new toner.",
+    "faq_yield": "A standard 206X cycle on the HP Color LaserJet Pro MFP M283fdw delivers up to 3,150 pages. Always choose the High-Yield (206X) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "hp-laserjet-m110w-toner-ink-replacement",
@@ -357,7 +547,17 @@
     "comp_cpp_cents": 2.0,
     "savings_pct": 61,
     "advisory": "Ultra-compact home laser; M110we (HP+ enabled) blocks non-HP chips permanently.",
-    "amazon_query": "HP 141A LaserJet M110w replacement"
+    "amazon_query": "HP 141A LaserJet M110w replacement",
+    "chip_status_short": "Smart Chip / Firmware Check",
+    "chip_advisory": "Disable automatic printer firmware updates and select 'With Chip' replacements to prevent cartridge lockout.",
+    "drum_replacement_rule": "All-in-one cartridge design; imaging drum is replaced automatically with every new toner",
+    "yield_tip": "Buying multi-packs of 141A reduces per-unit shipping cost and prevents mid-project downtime.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The HP LaserJet M110w uses 141A (W1410A) (Monochrome Laser) rated at approximately 950 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Disable automatic printer firmware updates and select 'With Chip' replacements to prevent cartridge lockout. Ultra-compact home laser; M110we (HP+ enabled) blocks non-HP chips permanently.",
+    "faq_drum": "Drum/Printhead architecture for the HP LaserJet M110w: Integrated Imaging Drum. All-in-one cartridge design; imaging drum is replaced automatically with every new toner.",
+    "faq_yield": "A standard 141A cycle on the HP LaserJet M110w delivers up to 950 pages. Buying multi-packs of 141A reduces per-unit shipping cost and prevents mid-project downtime."
   },
   {
     "slug": "hp-officejet-pro-9015e-toner-ink-replacement",
@@ -375,7 +575,17 @@
     "comp_cpp_cents": 0.72,
     "savings_pct": 71,
     "advisory": "If HP+ was activated during setup, only genuine 962/962XL will work; otherwise 962XL compatibles run fine.",
-    "amazon_query": "HP 962XL OfficeJet Pro 9015e replacement"
+    "amazon_query": "HP 962XL OfficeJet Pro 9015e replacement",
+    "chip_status_short": "Smart Chip / Firmware Check",
+    "chip_advisory": "Disable automatic printer firmware updates and select 'With Chip' replacements to prevent cartridge lockout.",
+    "drum_replacement_rule": "All-in-one cartridge design; imaging drum is replaced automatically with every new toner",
+    "yield_tip": "Always choose the High-Yield (962XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Remove orange plastic nozzle cap and pull vent tape completely off before snapping cartridge into the carriage until it clicks.",
+    "checklist_summary": "1. Open cartridge access door \u2192 2. Wait for carriage to center \u2192 3. Press release tab on empty cartridge \u2192 4. Unseal new cartridge vent \u2192 5. Snap in and run nozzle alignment.",
+    "faq_cartridge": "The HP OfficeJet Pro 9015e uses 962XL (High-Yield) / 962 (Standard) (Color Inkjet) rated at approximately 2,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Disable automatic printer firmware updates and select 'With Chip' replacements to prevent cartridge lockout. If HP+ was activated during setup, only genuine 962/962XL will work; otherwise 962XL compatibles run fine.",
+    "faq_drum": "Drum/Printhead architecture for the HP OfficeJet Pro 9015e: Integrated Printhead. All-in-one cartridge design; imaging drum is replaced automatically with every new toner.",
+    "faq_yield": "A standard 962XL cycle on the HP OfficeJet Pro 9015e delivers up to 2,000 pages. Always choose the High-Yield (962XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "hp-officejet-pro-9025e-toner-ink-replacement",
@@ -393,7 +603,17 @@
     "comp_cpp_cents": 0.72,
     "savings_pct": 71,
     "advisory": "High-speed dual-pass scanner; 962XL black yields 2,000 pages vs 1,000 on standard 962.",
-    "amazon_query": "HP 962XL OfficeJet Pro 9025e replacement"
+    "amazon_query": "HP 962XL OfficeJet Pro 9025e replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "All-in-one cartridge design; imaging drum is replaced automatically with every new toner",
+    "yield_tip": "Always choose the High-Yield (962XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Remove orange plastic nozzle cap and pull vent tape completely off before snapping cartridge into the carriage until it clicks.",
+    "checklist_summary": "1. Open cartridge access door \u2192 2. Wait for carriage to center \u2192 3. Press release tab on empty cartridge \u2192 4. Unseal new cartridge vent \u2192 5. Snap in and run nozzle alignment.",
+    "faq_cartridge": "The HP OfficeJet Pro 9025e uses 962XL (High-Yield) / 962 (Standard) (Color Inkjet) rated at approximately 2,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. High-speed dual-pass scanner; 962XL black yields 2,000 pages vs 1,000 on standard 962.",
+    "faq_drum": "Drum/Printhead architecture for the HP OfficeJet Pro 9025e: Integrated Printhead. All-in-one cartridge design; imaging drum is replaced automatically with every new toner.",
+    "faq_yield": "A standard 962XL cycle on the HP OfficeJet Pro 9025e delivers up to 2,000 pages. Always choose the High-Yield (962XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "hp-officejet-pro-8025e-toner-ink-replacement",
@@ -411,7 +631,17 @@
     "comp_cpp_cents": 1.57,
     "savings_pct": 68,
     "advisory": "Turn off 'HP Cartridge Protection' in Embedded Web Server to prevent chip lockouts.",
-    "amazon_query": "HP 910XL OfficeJet Pro 8025e replacement"
+    "amazon_query": "HP 910XL OfficeJet Pro 8025e replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "All-in-one cartridge design; imaging drum is replaced automatically with every new toner",
+    "yield_tip": "Always choose the High-Yield (910XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Remove orange plastic nozzle cap and pull vent tape completely off before snapping cartridge into the carriage until it clicks.",
+    "checklist_summary": "1. Open cartridge access door \u2192 2. Wait for carriage to center \u2192 3. Press release tab on empty cartridge \u2192 4. Unseal new cartridge vent \u2192 5. Snap in and run nozzle alignment.",
+    "faq_cartridge": "The HP OfficeJet Pro 8025e uses 910XL (High-Yield) / 910 (Standard) (Color Inkjet) rated at approximately 825 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Turn off 'HP Cartridge Protection' in Embedded Web Server to prevent chip lockouts.",
+    "faq_drum": "Drum/Printhead architecture for the HP OfficeJet Pro 8025e: Integrated Printhead. All-in-one cartridge design; imaging drum is replaced automatically with every new toner.",
+    "faq_yield": "A standard 910XL cycle on the HP OfficeJet Pro 8025e delivers up to 825 pages. Always choose the High-Yield (910XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "hp-envy-6055e-toner-ink-replacement",
@@ -429,7 +659,17 @@
     "comp_cpp_cents": 5.83,
     "savings_pct": 48,
     "advisory": "Tri-color + Black setup; replacing cartridge also refreshes the printhead nozzles automatically.",
-    "amazon_query": "HP 67XL ENVY 6055e replacement"
+    "amazon_query": "HP 67XL ENVY 6055e replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Periodic maintenance component (Printhead Built Into Cartridge); replace only when print quality degrades",
+    "yield_tip": "Always choose the High-Yield (67XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Remove orange plastic nozzle cap and pull vent tape completely off before snapping cartridge into the carriage until it clicks.",
+    "checklist_summary": "1. Open cartridge access door \u2192 2. Wait for carriage to center \u2192 3. Press release tab on empty cartridge \u2192 4. Unseal new cartridge vent \u2192 5. Snap in and run nozzle alignment.",
+    "faq_cartridge": "The HP ENVY 6055e uses 67XL (High-Yield) / 67 (Standard) (Color Inkjet) rated at approximately 240 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Tri-color + Black setup; replacing cartridge also refreshes the printhead nozzles automatically.",
+    "faq_drum": "Drum/Printhead architecture for the HP ENVY 6055e: Printhead Built Into Cartridge. Periodic maintenance component (Printhead Built Into Cartridge); replace only when print quality degrades.",
+    "faq_yield": "A standard 67XL cycle on the HP ENVY 6055e delivers up to 240 pages. Always choose the High-Yield (67XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "hp-deskjet-2755e-toner-ink-replacement",
@@ -447,7 +687,17 @@
     "comp_cpp_cents": 5.83,
     "savings_pct": 48,
     "advisory": "Always opt for 67XL over standard 67 (120 pages) to double yield per replacement.",
-    "amazon_query": "HP 67XL DeskJet 2755e replacement"
+    "amazon_query": "HP 67XL DeskJet 2755e replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Periodic maintenance component (Printhead Built Into Cartridge); replace only when print quality degrades",
+    "yield_tip": "Always choose the High-Yield (67XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Remove orange plastic nozzle cap and pull vent tape completely off before snapping cartridge into the carriage until it clicks.",
+    "checklist_summary": "1. Open cartridge access door \u2192 2. Wait for carriage to center \u2192 3. Press release tab on empty cartridge \u2192 4. Unseal new cartridge vent \u2192 5. Snap in and run nozzle alignment.",
+    "faq_cartridge": "The HP DeskJet 2755e uses 67XL (High-Yield) / 67 (Standard) (Color Inkjet) rated at approximately 240 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Always opt for 67XL over standard 67 (120 pages) to double yield per replacement.",
+    "faq_drum": "Drum/Printhead architecture for the HP DeskJet 2755e: Printhead Built Into Cartridge. Periodic maintenance component (Printhead Built Into Cartridge); replace only when print quality degrades.",
+    "faq_yield": "A standard 67XL cycle on the HP DeskJet 2755e delivers up to 240 pages. Always choose the High-Yield (67XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "canon-imageclass-mf445dw-toner-ink-replacement",
@@ -465,7 +715,17 @@
     "comp_cpp_cents": 0.3,
     "savings_pct": 81,
     "advisory": "Canon 057H shares hardware architecture with HP 58X; compatible 057H runs reliably without firmware blocks.",
-    "amazon_query": "Canon 057H imageCLASS MF445dw replacement"
+    "amazon_query": "Canon 057H imageCLASS MF445dw replacement",
+    "chip_status_short": "Smart Chip / Firmware Check",
+    "chip_advisory": "Disable automatic printer firmware updates and select 'With Chip' replacements to prevent cartridge lockout.",
+    "drum_replacement_rule": "All-in-one cartridge design; imaging drum is replaced automatically with every new toner",
+    "yield_tip": "Always choose the High-Yield (057H) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Canon imageCLASS MF445dw uses 057H (High-Yield) / 057 (Standard) (Monochrome Laser) rated at approximately 10,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Disable automatic printer firmware updates and select 'With Chip' replacements to prevent cartridge lockout. Canon 057H shares hardware architecture with HP 58X; compatible 057H runs reliably without firmware blocks.",
+    "faq_drum": "Drum/Printhead architecture for the Canon imageCLASS MF445dw: Integrated Drum & Toner. All-in-one cartridge design; imaging drum is replaced automatically with every new toner.",
+    "faq_yield": "A standard 057H cycle on the Canon imageCLASS MF445dw delivers up to 10,000 pages. Always choose the High-Yield (057H) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "canon-imageclass-lbp226dw-toner-ink-replacement",
@@ -483,7 +743,17 @@
     "comp_cpp_cents": 0.3,
     "savings_pct": 81,
     "advisory": "Single-function speedster; 057H delivers 10,000 pages (3.2x more than standard 057).",
-    "amazon_query": "Canon 057H imageCLASS LBP226dw replacement"
+    "amazon_query": "Canon 057H imageCLASS LBP226dw replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "All-in-one cartridge design; imaging drum is replaced automatically with every new toner",
+    "yield_tip": "Always choose the High-Yield (057H) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Canon imageCLASS LBP226dw uses 057H (High-Yield) / 057 (Standard) (Monochrome Laser) rated at approximately 10,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Single-function speedster; 057H delivers 10,000 pages (3.2x more than standard 057).",
+    "faq_drum": "Drum/Printhead architecture for the Canon imageCLASS LBP226dw: Integrated Drum & Toner. All-in-one cartridge design; imaging drum is replaced automatically with every new toner.",
+    "faq_yield": "A standard 057H cycle on the Canon imageCLASS LBP226dw delivers up to 10,000 pages. Always choose the High-Yield (057H) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "canon-imageclass-mf455dw-toner-ink-replacement",
@@ -501,7 +771,17 @@
     "comp_cpp_cents": 0.3,
     "savings_pct": 81,
     "advisory": "Upgraded touchscreen successor to MF445dw; takes identical 057 / 057H cartridges.",
-    "amazon_query": "Canon 057H imageCLASS MF455dw replacement"
+    "amazon_query": "Canon 057H imageCLASS MF455dw replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "All-in-one cartridge design; imaging drum is replaced automatically with every new toner",
+    "yield_tip": "Always choose the High-Yield (057H) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Canon imageCLASS MF455dw uses 057H (High-Yield) / 057 (Standard) (Monochrome Laser) rated at approximately 10,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Upgraded touchscreen successor to MF445dw; takes identical 057 / 057H cartridges.",
+    "faq_drum": "Drum/Printhead architecture for the Canon imageCLASS MF455dw: Integrated Drum & Toner. All-in-one cartridge design; imaging drum is replaced automatically with every new toner.",
+    "faq_yield": "A standard 057H cycle on the Canon imageCLASS MF455dw delivers up to 10,000 pages. Always choose the High-Yield (057H) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "canon-imageclass-mf644cdw-toner-ink-replacement",
@@ -519,7 +799,17 @@
     "comp_cpp_cents": 0.77,
     "savings_pct": 75,
     "advisory": "All-in-one color laser; 054H yields 3,100 black and 2,300 CMY pages with pre-installed chips.",
-    "amazon_query": "Canon 054H imageCLASS MF644Cdw replacement"
+    "amazon_query": "Canon 054H imageCLASS MF644Cdw replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "All-in-one cartridge design; imaging drum is replaced automatically with every new toner",
+    "yield_tip": "Always choose the High-Yield (054H) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Canon imageCLASS MF644Cdw uses 054H (High-Yield) / 054 (Standard) (Color Laser) rated at approximately 3,100 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. All-in-one color laser; 054H yields 3,100 black and 2,300 CMY pages with pre-installed chips.",
+    "faq_drum": "Drum/Printhead architecture for the Canon imageCLASS MF644Cdw: Integrated Drum & Toner. All-in-one cartridge design; imaging drum is replaced automatically with every new toner.",
+    "faq_yield": "A standard 054H cycle on the Canon imageCLASS MF644Cdw delivers up to 3,100 pages. Always choose the High-Yield (054H) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "canon-imageclass-mf743cdw-toner-ink-replacement",
@@ -537,7 +827,17 @@
     "comp_cpp_cents": 0.37,
     "savings_pct": 80,
     "advisory": "Heavy-duty color MFP; 055H yields 7,600 black / 5,900 color pages for low per-page cost.",
-    "amazon_query": "Canon 055H imageCLASS MF743Cdw replacement"
+    "amazon_query": "Canon 055H imageCLASS MF743Cdw replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "All-in-one cartridge design; imaging drum is replaced automatically with every new toner",
+    "yield_tip": "Always choose the High-Yield (055H) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Canon imageCLASS MF743Cdw uses 055H (High-Yield) / 055 (Standard) (Color Laser) rated at approximately 7,600 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Heavy-duty color MFP; 055H yields 7,600 black / 5,900 color pages for low per-page cost.",
+    "faq_drum": "Drum/Printhead architecture for the Canon imageCLASS MF743Cdw: Integrated Drum & Toner. All-in-one cartridge design; imaging drum is replaced automatically with every new toner.",
+    "faq_yield": "A standard 055H cycle on the Canon imageCLASS MF743Cdw delivers up to 7,600 pages. Always choose the High-Yield (055H) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "canon-imageclass-lbp622cdw-toner-ink-replacement",
@@ -555,7 +855,17 @@
     "comp_cpp_cents": 0.77,
     "savings_pct": 75,
     "advisory": "Compact duplex color laser; compatible 054H 4-pack costs less than a single OEM cartridge.",
-    "amazon_query": "Canon 054H imageCLASS LBP622Cdw replacement"
+    "amazon_query": "Canon 054H imageCLASS LBP622Cdw replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "All-in-one cartridge design; imaging drum is replaced automatically with every new toner",
+    "yield_tip": "Always choose the High-Yield (054H) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Canon imageCLASS LBP622Cdw uses 054H (High-Yield) / 054 (Standard) (Color Laser) rated at approximately 3,100 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Compact duplex color laser; compatible 054H 4-pack costs less than a single OEM cartridge.",
+    "faq_drum": "Drum/Printhead architecture for the Canon imageCLASS LBP622Cdw: Integrated Drum & Toner. All-in-one cartridge design; imaging drum is replaced automatically with every new toner.",
+    "faq_yield": "A standard 054H cycle on the Canon imageCLASS LBP622Cdw delivers up to 3,100 pages. Always choose the High-Yield (054H) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "canon-pixma-tr4720-toner-ink-replacement",
@@ -573,7 +883,17 @@
     "comp_cpp_cents": 3.87,
     "savings_pct": 48,
     "advisory": "Remanufactured PG-275XL/CL-276XL cartridges may display 'Low Ink'\u2014hold Stop/Reset for 5 seconds to bypass.",
-    "amazon_query": "Canon PG-275XL PIXMA TR4720 replacement"
+    "amazon_query": "Canon PG-275XL PIXMA TR4720 replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Periodic maintenance component (Printhead Built Into Cartridge); replace only when print quality degrades",
+    "yield_tip": "Always choose the High-Yield (PG-275XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Remove orange plastic nozzle cap and pull vent tape completely off before snapping cartridge into the carriage until it clicks.",
+    "checklist_summary": "1. Open cartridge access door \u2192 2. Wait for carriage to center \u2192 3. Press release tab on empty cartridge \u2192 4. Unseal new cartridge vent \u2192 5. Snap in and run nozzle alignment.",
+    "faq_cartridge": "The Canon PIXMA TR4720 uses PG-275XL (Black) / CL-276XL (Color) (Color Inkjet) rated at approximately 400 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Remanufactured PG-275XL/CL-276XL cartridges may display 'Low Ink'\u2014hold Stop/Reset for 5 seconds to bypass.",
+    "faq_drum": "Drum/Printhead architecture for the Canon PIXMA TR4720: Printhead Built Into Cartridge. Periodic maintenance component (Printhead Built Into Cartridge); replace only when print quality degrades.",
+    "faq_yield": "A standard PG-275XL cycle on the Canon PIXMA TR4720 delivers up to 400 pages. Always choose the High-Yield (PG-275XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "canon-pixma-ts6420a-toner-ink-replacement",
@@ -591,7 +911,17 @@
     "comp_cpp_cents": 3.75,
     "savings_pct": 48,
     "advisory": "Dual-paper-feed home printer; XL cartridges yield 400 black / 300 color pages.",
-    "amazon_query": "Canon PG-260XL PIXMA TS6420a replacement"
+    "amazon_query": "Canon PG-260XL PIXMA TS6420a replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Periodic maintenance component (Printhead Built Into Cartridge); replace only when print quality degrades",
+    "yield_tip": "Always choose the High-Yield (PG-260XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Remove orange plastic nozzle cap and pull vent tape completely off before snapping cartridge into the carriage until it clicks.",
+    "checklist_summary": "1. Open cartridge access door \u2192 2. Wait for carriage to center \u2192 3. Press release tab on empty cartridge \u2192 4. Unseal new cartridge vent \u2192 5. Snap in and run nozzle alignment.",
+    "faq_cartridge": "The Canon PIXMA TS6420a uses PG-260XL (Black) / CL-261XL (Color) (Color Inkjet) rated at approximately 400 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Dual-paper-feed home printer; XL cartridges yield 400 black / 300 color pages.",
+    "faq_drum": "Drum/Printhead architecture for the Canon PIXMA TS6420a: Printhead Built Into Cartridge. Periodic maintenance component (Printhead Built Into Cartridge); replace only when print quality degrades.",
+    "faq_yield": "A standard PG-260XL cycle on the Canon PIXMA TS6420a delivers up to 400 pages. Always choose the High-Yield (PG-260XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "canon-pixma-g3270-megatank-toner-ink-replacement",
@@ -609,7 +939,17 @@
     "comp_cpp_cents": 0.12,
     "savings_pct": 61,
     "advisory": "Bottle-fed MegaTank system; a single $18 GI-21 black bottle prints up to 6,000 pages.",
-    "amazon_query": "Canon GI-21 Pigment Black + GI-21 CMY Bottles PIXMA G3270 MegaTank replacement"
+    "amazon_query": "Canon GI-21 Pigment Black + GI-21 CMY Bottles PIXMA G3270 MegaTank replacement",
+    "chip_status_short": "Zero Chip / DRM Lock",
+    "chip_advisory": "Chip-free refillable bottle or direct thermal media architecture; no electronic cartridge lockout.",
+    "drum_replacement_rule": "Periodic maintenance component (Replaceable MC-G04 Maintenance Cartridge); replace only when print quality degrades",
+    "yield_tip": "One full bottle set (GI-21 Pigment Black + GI-21 CMY Bottles) yields up to 6,000 pages\u2014equivalent to roughly 20\u201330 traditional ink cartridges.",
+    "install_steps": "Align keyed bottle nozzle vertically onto the matching color tank port\u2014gravity-fed valves stop automatically when full without squeezing.",
+    "checklist_summary": "1. Lift scanner/ink tank lid \u2192 2. Uncap matching color tank \u2192 3. Invert keyed bottle onto inlet valve \u2192 4. Wait until tank reaches top line \u2192 5. Run printhead check if needed.",
+    "faq_cartridge": "The Canon PIXMA G3270 MegaTank uses GI-21 Pigment Black + GI-21 CMY Bottles (Refillable Ink Tank) rated at approximately 6,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Chip-free refillable bottle or direct thermal media architecture; no electronic cartridge lockout. Bottle-fed MegaTank system; a single $18 GI-21 black bottle prints up to 6,000 pages.",
+    "faq_drum": "Drum/Printhead architecture for the Canon PIXMA G3270 MegaTank: Replaceable MC-G04 Maintenance Cartridge. Periodic maintenance component (Replaceable MC-G04 Maintenance Cartridge); replace only when print quality degrades.",
+    "faq_yield": "A standard GI-21 Pigment Black + GI-21 CMY Bottles cycle on the Canon PIXMA G3270 MegaTank delivers up to 6,000 pages. One full bottle set (GI-21 Pigment Black + GI-21 CMY Bottles) yields up to 6,000 pages\u2014equivalent to roughly 20\u201330 traditional ink cartridges."
   },
   {
     "slug": "epson-workforce-pro-wf-3820-toner-ink-replacement",
@@ -627,7 +967,17 @@
     "comp_cpp_cents": 1.04,
     "savings_pct": 71,
     "advisory": "Disable 'Epson Firmware Update' in printer settings; 822XL black prints 1,100 pages vs 350 on 822.",
-    "amazon_query": "Epson 822XL WorkForce Pro WF-3820 replacement"
+    "amazon_query": "Epson 822XL WorkForce Pro WF-3820 replacement",
+    "chip_status_short": "Smart Chip / Firmware Check",
+    "chip_advisory": "Disable automatic printer firmware updates and select 'With Chip' replacements to prevent cartridge lockout.",
+    "drum_replacement_rule": "Built-in permanent head; no routine drum replacement required",
+    "yield_tip": "Always choose the High-Yield (822XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Remove orange plastic nozzle cap and pull vent tape completely off before snapping cartridge into the carriage until it clicks.",
+    "checklist_summary": "1. Open cartridge access door \u2192 2. Wait for carriage to center \u2192 3. Press release tab on empty cartridge \u2192 4. Unseal new cartridge vent \u2192 5. Snap in and run nozzle alignment.",
+    "faq_cartridge": "The Epson WorkForce Pro WF-3820 uses 822XL (High-Yield) / 822 (Standard) (Color Inkjet) rated at approximately 1,100 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Disable automatic printer firmware updates and select 'With Chip' replacements to prevent cartridge lockout. Disable 'Epson Firmware Update' in printer settings; 822XL black prints 1,100 pages vs 350 on 822.",
+    "faq_drum": "Drum/Printhead architecture for the Epson WorkForce Pro WF-3820: PrecisionCore Permanent Printhead. Built-in permanent head; no routine drum replacement required.",
+    "faq_yield": "A standard 822XL cycle on the Epson WorkForce Pro WF-3820 delivers up to 1,100 pages. Always choose the High-Yield (822XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "epson-workforce-pro-wf-4830-toner-ink-replacement",
@@ -645,7 +995,17 @@
     "comp_cpp_cents": 1.04,
     "savings_pct": 71,
     "advisory": "Dual-tray office inkjet; never run cartridges completely dry to protect the permanent PrecisionCore head.",
-    "amazon_query": "Epson 822XL WorkForce Pro WF-4830 replacement"
+    "amazon_query": "Epson 822XL WorkForce Pro WF-4830 replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Built-in permanent head; no routine drum replacement required",
+    "yield_tip": "Always choose the High-Yield (822XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Remove orange plastic nozzle cap and pull vent tape completely off before snapping cartridge into the carriage until it clicks.",
+    "checklist_summary": "1. Open cartridge access door \u2192 2. Wait for carriage to center \u2192 3. Press release tab on empty cartridge \u2192 4. Unseal new cartridge vent \u2192 5. Snap in and run nozzle alignment.",
+    "faq_cartridge": "The Epson WorkForce Pro WF-4830 uses 822XL (High-Yield) / 822 (Standard) (Color Inkjet) rated at approximately 1,100 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Dual-tray office inkjet; never run cartridges completely dry to protect the permanent PrecisionCore head.",
+    "faq_drum": "Drum/Printhead architecture for the Epson WorkForce Pro WF-4830: PrecisionCore Permanent Printhead. Built-in permanent head; no routine drum replacement required.",
+    "faq_yield": "A standard 822XL cycle on the Epson WorkForce Pro WF-4830 delivers up to 1,100 pages. Always choose the High-Yield (822XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "epson-workforce-pro-wf-7840-toner-ink-replacement",
@@ -663,7 +1023,17 @@
     "comp_cpp_cents": 1.18,
     "savings_pct": 69,
     "advisory": "Prints up to 13x19 inches; 812XL pigment ink resists smudging on blueprints and brochures.",
-    "amazon_query": "Epson 812XL WorkForce Pro WF-7840 replacement"
+    "amazon_query": "Epson 812XL WorkForce Pro WF-7840 replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Built-in permanent head; no routine drum replacement required",
+    "yield_tip": "Always choose the High-Yield (812XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Remove orange plastic nozzle cap and pull vent tape completely off before snapping cartridge into the carriage until it clicks.",
+    "checklist_summary": "1. Open cartridge access door \u2192 2. Wait for carriage to center \u2192 3. Press release tab on empty cartridge \u2192 4. Unseal new cartridge vent \u2192 5. Snap in and run nozzle alignment.",
+    "faq_cartridge": "The Epson WorkForce Pro WF-7840 uses 812XL (High-Yield) / 812 (Standard) (Wide-Format Inkjet) rated at approximately 1,100 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Prints up to 13x19 inches; 812XL pigment ink resists smudging on blueprints and brochures.",
+    "faq_drum": "Drum/Printhead architecture for the Epson WorkForce Pro WF-7840: PrecisionCore Permanent Printhead. Built-in permanent head; no routine drum replacement required.",
+    "faq_yield": "A standard 812XL cycle on the Epson WorkForce Pro WF-7840 delivers up to 1,100 pages. Always choose the High-Yield (812XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "epson-expression-home-xp-4200-toner-ink-replacement",
@@ -681,7 +1051,17 @@
     "comp_cpp_cents": 2.5,
     "savings_pct": 62,
     "advisory": "Compact 4-cartridge system; replace only the individual color that runs out.",
-    "amazon_query": "Epson 232XL Expression Home XP-4200 replacement"
+    "amazon_query": "Epson 232XL Expression Home XP-4200 replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Periodic maintenance component (MicroPiezo Printhead); replace only when print quality degrades",
+    "yield_tip": "Always choose the High-Yield (232XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Remove orange plastic nozzle cap and pull vent tape completely off before snapping cartridge into the carriage until it clicks.",
+    "checklist_summary": "1. Open cartridge access door \u2192 2. Wait for carriage to center \u2192 3. Press release tab on empty cartridge \u2192 4. Unseal new cartridge vent \u2192 5. Snap in and run nozzle alignment.",
+    "faq_cartridge": "The Epson Expression Home XP-4200 uses 232XL (High-Yield) / 232 (Standard) (Color Inkjet) rated at approximately 380 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Compact 4-cartridge system; replace only the individual color that runs out.",
+    "faq_drum": "Drum/Printhead architecture for the Epson Expression Home XP-4200: MicroPiezo Printhead. Periodic maintenance component (MicroPiezo Printhead); replace only when print quality degrades.",
+    "faq_yield": "A standard 232XL cycle on the Epson Expression Home XP-4200 delivers up to 380 pages. Always choose the High-Yield (232XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "epson-ecotank-et-2850-toner-ink-replacement",
@@ -699,7 +1079,17 @@
     "comp_cpp_cents": 0.1,
     "savings_pct": 63,
     "advisory": "Cartridge-free tank printer; keyed 502 auto-stop bottles prevent wrong-color spills and yield 7,500 pages.",
-    "amazon_query": "Epson 502 Ink Bottles EcoTank ET-2850 replacement"
+    "amazon_query": "Epson 502 Ink Bottles EcoTank ET-2850 replacement",
+    "chip_status_short": "Zero Chip / DRM Lock",
+    "chip_advisory": "Chip-free refillable bottle or direct thermal media architecture; no electronic cartridge lockout.",
+    "drum_replacement_rule": "Periodic maintenance component (Replaceable Maintenance Box); replace only when print quality degrades",
+    "yield_tip": "One full bottle set (502 Ink Bottles) yields up to 7,500 pages\u2014equivalent to roughly 20\u201330 traditional ink cartridges.",
+    "install_steps": "Align keyed bottle nozzle vertically onto the matching color tank port\u2014gravity-fed valves stop automatically when full without squeezing.",
+    "checklist_summary": "1. Lift scanner/ink tank lid \u2192 2. Uncap matching color tank \u2192 3. Invert keyed bottle onto inlet valve \u2192 4. Wait until tank reaches top line \u2192 5. Run printhead check if needed.",
+    "faq_cartridge": "The Epson EcoTank ET-2850 uses 502 Ink Bottles (Black + CMY) (Refillable Ink Tank) rated at approximately 7,500 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Chip-free refillable bottle or direct thermal media architecture; no electronic cartridge lockout. Cartridge-free tank printer; keyed 502 auto-stop bottles prevent wrong-color spills and yield 7,500 pages.",
+    "faq_drum": "Drum/Printhead architecture for the Epson EcoTank ET-2850: Replaceable Maintenance Box. Periodic maintenance component (Replaceable Maintenance Box); replace only when print quality degrades.",
+    "faq_yield": "A standard 502 Ink Bottles cycle on the Epson EcoTank ET-2850 delivers up to 7,500 pages. One full bottle set (502 Ink Bottles) yields up to 7,500 pages\u2014equivalent to roughly 20\u201330 traditional ink cartridges."
   },
   {
     "slug": "epson-ecotank-et-3850-toner-ink-replacement",
@@ -717,7 +1107,17 @@
     "comp_cpp_cents": 0.1,
     "savings_pct": 63,
     "advisory": "ADF + Ethernet EcoTank; cost per page drops below $0.003 even with genuine Epson 502 bottles.",
-    "amazon_query": "Epson 502 Ink Bottles EcoTank ET-3850 replacement"
+    "amazon_query": "Epson 502 Ink Bottles EcoTank ET-3850 replacement",
+    "chip_status_short": "Zero Chip / DRM Lock",
+    "chip_advisory": "Chip-free refillable bottle or direct thermal media architecture; no electronic cartridge lockout.",
+    "drum_replacement_rule": "Periodic maintenance component (Replaceable Maintenance Box); replace only when print quality degrades",
+    "yield_tip": "One full bottle set (502 Ink Bottles) yields up to 7,500 pages\u2014equivalent to roughly 20\u201330 traditional ink cartridges.",
+    "install_steps": "Align keyed bottle nozzle vertically onto the matching color tank port\u2014gravity-fed valves stop automatically when full without squeezing.",
+    "checklist_summary": "1. Lift scanner/ink tank lid \u2192 2. Uncap matching color tank \u2192 3. Invert keyed bottle onto inlet valve \u2192 4. Wait until tank reaches top line \u2192 5. Run printhead check if needed.",
+    "faq_cartridge": "The Epson EcoTank ET-3850 uses 502 Ink Bottles (Black + CMY) (Refillable Ink Tank) rated at approximately 7,500 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Chip-free refillable bottle or direct thermal media architecture; no electronic cartridge lockout. ADF + Ethernet EcoTank; cost per page drops below $0.003 even with genuine Epson 502 bottles.",
+    "faq_drum": "Drum/Printhead architecture for the Epson EcoTank ET-3850: Replaceable Maintenance Box. Periodic maintenance component (Replaceable Maintenance Box); replace only when print quality degrades.",
+    "faq_yield": "A standard 502 Ink Bottles cycle on the Epson EcoTank ET-3850 delivers up to 7,500 pages. One full bottle set (502 Ink Bottles) yields up to 7,500 pages\u2014equivalent to roughly 20\u201330 traditional ink cartridges."
   },
   {
     "slug": "epson-ecotank-et-4850-toner-ink-replacement",
@@ -735,7 +1135,17 @@
     "comp_cpp_cents": 0.1,
     "savings_pct": 63,
     "advisory": "Flagship office EcoTank; keep a spare maintenance box on hand after 15,000+ pages.",
-    "amazon_query": "Epson 502 Ink Bottles EcoTank ET-4850 replacement"
+    "amazon_query": "Epson 502 Ink Bottles EcoTank ET-4850 replacement",
+    "chip_status_short": "Zero Chip / DRM Lock",
+    "chip_advisory": "Chip-free refillable bottle or direct thermal media architecture; no electronic cartridge lockout.",
+    "drum_replacement_rule": "Periodic maintenance component (Replaceable Maintenance Box); replace only when print quality degrades",
+    "yield_tip": "One full bottle set (502 Ink Bottles) yields up to 7,500 pages\u2014equivalent to roughly 20\u201330 traditional ink cartridges.",
+    "install_steps": "Align keyed bottle nozzle vertically onto the matching color tank port\u2014gravity-fed valves stop automatically when full without squeezing.",
+    "checklist_summary": "1. Lift scanner/ink tank lid \u2192 2. Uncap matching color tank \u2192 3. Invert keyed bottle onto inlet valve \u2192 4. Wait until tank reaches top line \u2192 5. Run printhead check if needed.",
+    "faq_cartridge": "The Epson EcoTank ET-4850 uses 502 Ink Bottles (Black + CMY) (Refillable Ink Tank) rated at approximately 7,500 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Chip-free refillable bottle or direct thermal media architecture; no electronic cartridge lockout. Flagship office EcoTank; keep a spare maintenance box on hand after 15,000+ pages.",
+    "faq_drum": "Drum/Printhead architecture for the Epson EcoTank ET-4850: Replaceable Maintenance Box. Periodic maintenance component (Replaceable Maintenance Box); replace only when print quality degrades.",
+    "faq_yield": "A standard 502 Ink Bottles cycle on the Epson EcoTank ET-4850 delivers up to 7,500 pages. One full bottle set (502 Ink Bottles) yields up to 7,500 pages\u2014equivalent to roughly 20\u201330 traditional ink cartridges."
   },
   {
     "slug": "brother-dcp-l2640dw-toner-ink-replacement",
@@ -748,7 +1158,17 @@
     "drum_note": "DR830 Drum Unit",
     "page_yield": 3000,
     "advisory": "2024+ Brother AIO laser; select TN830XL replacements with pre-installed IC chips for instant recognition.",
-    "amazon_query": "Brother TN830XL DCP-L2640DW replacement"
+    "amazon_query": "Brother TN830XL DCP-L2640DW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR830 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN830XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother DCP-L2640DW uses TN830XL (High-Yield) / TN830 (Standard) (Monochrome Laser) rated at approximately 3,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. 2024+ Brother AIO laser; select TN830XL replacements with pre-installed IC chips for instant recognition.",
+    "faq_drum": "Drum/Printhead architecture for the Brother DCP-L2640DW: DR830 Drum Unit. Separate consumable unit (DR830 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN830XL cycle on the Brother DCP-L2640DW delivers up to 3,000 pages. Always choose the High-Yield (TN830XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-hl-l2405w-toner-ink-replacement",
@@ -761,7 +1181,17 @@
     "drum_note": "DR830 Drum Unit",
     "page_yield": 3000,
     "advisory": "Single-function wireless compact laser; compatible TN830XL requires an updated IC chip.",
-    "amazon_query": "Brother TN830XL HL-L2405W replacement"
+    "amazon_query": "Brother TN830XL HL-L2405W replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR830 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN830XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother HL-L2405W uses TN830XL (High-Yield) / TN830 (Standard) (Monochrome Laser) rated at approximately 3,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Single-function wireless compact laser; compatible TN830XL requires an updated IC chip.",
+    "faq_drum": "Drum/Printhead architecture for the Brother HL-L2405W: DR830 Drum Unit. Separate consumable unit (DR830 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN830XL cycle on the Brother HL-L2405W delivers up to 3,000 pages. Always choose the High-Yield (TN830XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-hl-l2465dw-toner-ink-replacement",
@@ -774,7 +1204,17 @@
     "drum_note": "DR830 Drum Unit",
     "page_yield": 3000,
     "advisory": "Refresh model using TN830/TN830XL cartridges; DR830 drum is rated for 15,000 pages.",
-    "amazon_query": "Brother TN830XL HL-L2465DW replacement"
+    "amazon_query": "Brother TN830XL HL-L2465DW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR830 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN830XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother HL-L2465DW uses TN830XL (High-Yield) / TN830 (Standard) (Monochrome Laser) rated at approximately 3,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Refresh model using TN830/TN830XL cartridges; DR830 drum is rated for 15,000 pages.",
+    "faq_drum": "Drum/Printhead architecture for the Brother HL-L2465DW: DR830 Drum Unit. Separate consumable unit (DR830 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN830XL cycle on the Brother HL-L2465DW delivers up to 3,000 pages. Always choose the High-Yield (TN830XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-mfc-l2807dw-toner-ink-replacement",
@@ -787,7 +1227,17 @@
     "drum_note": "DR830 Drum Unit",
     "page_yield": 3000,
     "advisory": "Office AIO laser; disable automatic firmware updates in Web Based Management to protect chip compatibility.",
-    "amazon_query": "Brother TN830XL MFC-L2807DW replacement"
+    "amazon_query": "Brother TN830XL MFC-L2807DW replacement",
+    "chip_status_short": "Smart Chip / Firmware Check",
+    "chip_advisory": "Disable automatic printer firmware updates and select 'With Chip' replacements to prevent cartridge lockout.",
+    "drum_replacement_rule": "Separate consumable unit (DR830 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN830XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother MFC-L2807DW uses TN830XL (High-Yield) / TN830 (Standard) (Monochrome Laser) rated at approximately 3,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Disable automatic printer firmware updates and select 'With Chip' replacements to prevent cartridge lockout. Office AIO laser; disable automatic firmware updates in Web Based Management to protect chip compatibility.",
+    "faq_drum": "Drum/Printhead architecture for the Brother MFC-L2807DW: DR830 Drum Unit. Separate consumable unit (DR830 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN830XL cycle on the Brother MFC-L2807DW delivers up to 3,000 pages. Always choose the High-Yield (TN830XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-hl-l2300d-toner-ink-replacement",
@@ -800,7 +1250,17 @@
     "drum_note": "DR630 Drum Unit",
     "page_yield": 2600,
     "advisory": "Classic USB-only workhorse; uses mechanical flag-gear detection with zero electronic chip blocks.",
-    "amazon_query": "Brother TN660 HL-L2300D replacement"
+    "amazon_query": "Brother TN660 HL-L2300D replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR630 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN660) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother HL-L2300D uses TN660 (High-Yield) / TN630 (Standard) (Monochrome Laser) rated at approximately 2,600 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Classic USB-only workhorse; uses mechanical flag-gear detection with zero electronic chip blocks.",
+    "faq_drum": "Drum/Printhead architecture for the Brother HL-L2300D: DR630 Drum Unit. Separate consumable unit (DR630 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN660 cycle on the Brother HL-L2300D delivers up to 2,600 pages. Always choose the High-Yield (TN660) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-hl-l2340dw-toner-ink-replacement",
@@ -813,7 +1273,17 @@
     "drum_note": "DR630 Drum Unit",
     "page_yield": 2600,
     "advisory": "Wireless compact laser; TN660 high-yield more than doubles the 1,200-page yield of TN630.",
-    "amazon_query": "Brother TN660 HL-L2340DW replacement"
+    "amazon_query": "Brother TN660 HL-L2340DW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR630 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN660) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother HL-L2340DW uses TN660 (High-Yield) / TN630 (Standard) (Monochrome Laser) rated at approximately 2,600 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Wireless compact laser; TN660 high-yield more than doubles the 1,200-page yield of TN630.",
+    "faq_drum": "Drum/Printhead architecture for the Brother HL-L2340DW: DR630 Drum Unit. Separate consumable unit (DR630 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN660 cycle on the Brother HL-L2340DW delivers up to 2,600 pages. Always choose the High-Yield (TN660) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-hl-l2380dw-toner-ink-replacement",
@@ -826,7 +1296,17 @@
     "drum_note": "DR630 Drum Unit",
     "page_yield": 2600,
     "advisory": "Touchscreen flatbed laser; compatible TN660 cartridges work reliably without firmware interference.",
-    "amazon_query": "Brother TN660 HL-L2380DW replacement"
+    "amazon_query": "Brother TN660 HL-L2380DW replacement",
+    "chip_status_short": "Smart Chip / Firmware Check",
+    "chip_advisory": "Disable automatic printer firmware updates and select 'With Chip' replacements to prevent cartridge lockout.",
+    "drum_replacement_rule": "Separate consumable unit (DR630 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN660) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother HL-L2380DW uses TN660 (High-Yield) / TN630 (Standard) (Monochrome Laser) rated at approximately 2,600 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Disable automatic printer firmware updates and select 'With Chip' replacements to prevent cartridge lockout. Touchscreen flatbed laser; compatible TN660 cartridges work reliably without firmware interference.",
+    "faq_drum": "Drum/Printhead architecture for the Brother HL-L2380DW: DR630 Drum Unit. Separate consumable unit (DR630 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN660 cycle on the Brother HL-L2380DW delivers up to 2,600 pages. Always choose the High-Yield (TN660) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-mfc-l2700dw-toner-ink-replacement",
@@ -839,7 +1319,17 @@
     "drum_note": "DR630 Drum Unit",
     "page_yield": 2600,
     "advisory": "Popular small-office AIO; DR630 drum unit is separate and lasts roughly 12,000 pages.",
-    "amazon_query": "Brother TN660 MFC-L2700DW replacement"
+    "amazon_query": "Brother TN660 MFC-L2700DW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR630 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN660) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother MFC-L2700DW uses TN660 (High-Yield) / TN630 (Standard) (Monochrome Laser) rated at approximately 2,600 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Popular small-office AIO; DR630 drum unit is separate and lasts roughly 12,000 pages.",
+    "faq_drum": "Drum/Printhead architecture for the Brother MFC-L2700DW: DR630 Drum Unit. Separate consumable unit (DR630 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN660 cycle on the Brother MFC-L2700DW delivers up to 2,600 pages. Always choose the High-Yield (TN660) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-mfc-l2740dw-toner-ink-replacement",
@@ -852,7 +1342,17 @@
     "drum_note": "DR630 Drum Unit",
     "page_yield": 2600,
     "advisory": "Single-pass duplex scanner MFP; accepts all third-party TN660 cartridges seamlessly.",
-    "amazon_query": "Brother TN660 MFC-L2740DW replacement"
+    "amazon_query": "Brother TN660 MFC-L2740DW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR630 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN660) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother MFC-L2740DW uses TN660 (High-Yield) / TN630 (Standard) (Monochrome Laser) rated at approximately 2,600 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Single-pass duplex scanner MFP; accepts all third-party TN660 cartridges seamlessly.",
+    "faq_drum": "Drum/Printhead architecture for the Brother MFC-L2740DW: DR630 Drum Unit. Separate consumable unit (DR630 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN660 cycle on the Brother MFC-L2740DW delivers up to 2,600 pages. Always choose the High-Yield (TN660) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-hl-2270dw-toner-ink-replacement",
@@ -865,7 +1365,17 @@
     "drum_note": "DR420 Drum Unit",
     "page_yield": 2600,
     "advisory": "Legacy Brother best-seller; uses physical reset gear on TN450 cartridges with no chip restrictions.",
-    "amazon_query": "Brother TN450 HL-2270DW replacement"
+    "amazon_query": "Brother TN450 HL-2270DW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR420 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN450) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother HL-2270DW uses TN450 (High-Yield) / TN420 (Standard) (Monochrome Laser) rated at approximately 2,600 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Legacy Brother best-seller; uses physical reset gear on TN450 cartridges with no chip restrictions.",
+    "faq_drum": "Drum/Printhead architecture for the Brother HL-2270DW: DR420 Drum Unit. Separate consumable unit (DR420 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN450 cycle on the Brother HL-2270DW delivers up to 2,600 pages. Always choose the High-Yield (TN450) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-hl-2280dw-toner-ink-replacement",
@@ -878,7 +1388,17 @@
     "drum_note": "DR420 Drum Unit",
     "page_yield": 2600,
     "advisory": "Flatbed legacy laser; pair TN450 high-yield toner with DR420 drum unit every 4-5 toner cycles.",
-    "amazon_query": "Brother TN450 HL-2280DW replacement"
+    "amazon_query": "Brother TN450 HL-2280DW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR420 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN450) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother HL-2280DW uses TN450 (High-Yield) / TN420 (Standard) (Monochrome Laser) rated at approximately 2,600 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Flatbed legacy laser; pair TN450 high-yield toner with DR420 drum unit every 4-5 toner cycles.",
+    "faq_drum": "Drum/Printhead architecture for the Brother HL-2280DW: DR420 Drum Unit. Separate consumable unit (DR420 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN450 cycle on the Brother HL-2280DW delivers up to 2,600 pages. Always choose the High-Yield (TN450) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-mfc-7360n-toner-ink-replacement",
@@ -891,7 +1411,17 @@
     "drum_note": "DR420 Drum Unit",
     "page_yield": 2600,
     "advisory": "Networked office MFP; TN450 delivers 2,600 pages at 5% ISO coverage.",
-    "amazon_query": "Brother TN450 MFC-7360N replacement"
+    "amazon_query": "Brother TN450 MFC-7360N replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR420 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN450) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother MFC-7360N uses TN450 (High-Yield) / TN420 (Standard) (Monochrome Laser) rated at approximately 2,600 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Networked office MFP; TN450 delivers 2,600 pages at 5% ISO coverage.",
+    "faq_drum": "Drum/Printhead architecture for the Brother MFC-7360N: DR420 Drum Unit. Separate consumable unit (DR420 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN450 cycle on the Brother MFC-7360N delivers up to 2,600 pages. Always choose the High-Yield (TN450) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-mfc-7860dw-toner-ink-replacement",
@@ -904,7 +1434,17 @@
     "drum_note": "DR420 Drum Unit",
     "page_yield": 2600,
     "advisory": "Duplex wireless legacy MFP; completely immune to modern chip-lockout firmware.",
-    "amazon_query": "Brother TN450 MFC-7860DW replacement"
+    "amazon_query": "Brother TN450 MFC-7860DW replacement",
+    "chip_status_short": "Smart Chip / Firmware Check",
+    "chip_advisory": "Disable automatic printer firmware updates and select 'With Chip' replacements to prevent cartridge lockout.",
+    "drum_replacement_rule": "Separate consumable unit (DR420 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN450) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother MFC-7860DW uses TN450 (High-Yield) / TN420 (Standard) (Monochrome Laser) rated at approximately 2,600 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Disable automatic printer firmware updates and select 'With Chip' replacements to prevent cartridge lockout. Duplex wireless legacy MFP; completely immune to modern chip-lockout firmware.",
+    "faq_drum": "Drum/Printhead architecture for the Brother MFC-7860DW: DR420 Drum Unit. Separate consumable unit (DR420 Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN450 cycle on the Brother MFC-7860DW delivers up to 2,600 pages. Always choose the High-Yield (TN450) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-hl-l3220cdw-toner-ink-replacement",
@@ -917,7 +1457,17 @@
     "drum_note": "DR229CL Drum Unit",
     "page_yield": 3000,
     "advisory": "New-generation Brother color LED printer; buy TN229XL cartridges explicitly labeled 'With Chip'.",
-    "amazon_query": "Brother TN229XL HL-L3220CDW replacement"
+    "amazon_query": "Brother TN229XL HL-L3220CDW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR229CL Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN229XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother HL-L3220CDW uses TN229XL (High-Yield) / TN229 (Standard) (Color Laser) rated at approximately 3,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. New-generation Brother color LED printer; buy TN229XL cartridges explicitly labeled 'With Chip'.",
+    "faq_drum": "Drum/Printhead architecture for the Brother HL-L3220CDW: DR229CL Drum Unit. Separate consumable unit (DR229CL Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN229XL cycle on the Brother HL-L3220CDW delivers up to 3,000 pages. Always choose the High-Yield (TN229XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-hl-l3280cdw-toner-ink-replacement",
@@ -930,7 +1480,17 @@
     "drum_note": "DR229CL Drum Unit",
     "page_yield": 3000,
     "advisory": "Color duplex printer; TN229XL yields 3,000 black and 2,300 color pages vs 1,500/1,200 on TN229.",
-    "amazon_query": "Brother TN229XL HL-L3280CDW replacement"
+    "amazon_query": "Brother TN229XL HL-L3280CDW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR229CL Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN229XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother HL-L3280CDW uses TN229XL (High-Yield) / TN229 (Standard) (Color Laser) rated at approximately 3,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Color duplex printer; TN229XL yields 3,000 black and 2,300 color pages vs 1,500/1,200 on TN229.",
+    "faq_drum": "Drum/Printhead architecture for the Brother HL-L3280CDW: DR229CL Drum Unit. Separate consumable unit (DR229CL Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN229XL cycle on the Brother HL-L3280CDW delivers up to 3,000 pages. Always choose the High-Yield (TN229XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-mfc-l3720cdw-toner-ink-replacement",
@@ -943,7 +1503,17 @@
     "drum_note": "DR229CL Drum Unit",
     "page_yield": 3000,
     "advisory": "Compact color laser AIO; ensure compatible TN229XL replacements include pre-installed smart chips.",
-    "amazon_query": "Brother TN229XL MFC-L3720CDW replacement"
+    "amazon_query": "Brother TN229XL MFC-L3720CDW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR229CL Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN229XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother MFC-L3720CDW uses TN229XL (High-Yield) / TN229 (Standard) (Color Laser) rated at approximately 3,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Compact color laser AIO; ensure compatible TN229XL replacements include pre-installed smart chips.",
+    "faq_drum": "Drum/Printhead architecture for the Brother MFC-L3720CDW: DR229CL Drum Unit. Separate consumable unit (DR229CL Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN229XL cycle on the Brother MFC-L3720CDW delivers up to 3,000 pages. Always choose the High-Yield (TN229XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-mfc-l3780cdw-toner-ink-replacement",
@@ -956,7 +1526,17 @@
     "drum_note": "DR229CL Drum Unit",
     "page_yield": 3000,
     "advisory": "High-speed color MFP; also accepts ultra-high-yield TN229V black (4,500 pages).",
-    "amazon_query": "Brother TN229XL MFC-L3780CDW replacement"
+    "amazon_query": "Brother TN229XL MFC-L3780CDW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR229CL Drum Unit) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN229XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother MFC-L3780CDW uses TN229XL (High-Yield) / TN229 (Standard) (Color Laser) rated at approximately 3,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. High-speed color MFP; also accepts ultra-high-yield TN229V black (4,500 pages).",
+    "faq_drum": "Drum/Printhead architecture for the Brother MFC-L3780CDW: DR229CL Drum Unit. Separate consumable unit (DR229CL Drum Unit) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN229XL cycle on the Brother MFC-L3780CDW delivers up to 3,000 pages. Always choose the High-Yield (TN229XL) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-hl-l3210cw-toner-ink-replacement",
@@ -969,7 +1549,17 @@
     "drum_note": "DR223CL Drum Set",
     "page_yield": 3000,
     "advisory": "Wireless color LED printer; TN227 cartridges fit identically to starter TN223 units.",
-    "amazon_query": "Brother TN227BK/C/M/Y HL-L3210CW replacement"
+    "amazon_query": "Brother TN227BK/C/M/Y HL-L3210CW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR223CL Drum Set) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN227BK/C/M/Y) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother HL-L3210CW uses TN227BK/C/M/Y (High-Yield) / TN223 (Color Laser) rated at approximately 3,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Wireless color LED printer; TN227 cartridges fit identically to starter TN223 units.",
+    "faq_drum": "Drum/Printhead architecture for the Brother HL-L3210CW: DR223CL Drum Set. Separate consumable unit (DR223CL Drum Set) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN227BK/C/M/Y cycle on the Brother HL-L3210CW delivers up to 3,000 pages. Always choose the High-Yield (TN227BK/C/M/Y) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   },
   {
     "slug": "brother-hl-l3230cdw-toner-ink-replacement",
@@ -982,6 +1572,16 @@
     "drum_note": "DR223CL Drum Set",
     "page_yield": 3000,
     "advisory": "Auto-duplex color laser; compatible TN227 sets come pre-chipped for plug-and-play installation.",
-    "amazon_query": "Brother TN227BK/C/M/Y HL-L3230CDW replacement"
+    "amazon_query": "Brother TN227BK/C/M/Y HL-L3230CDW replacement",
+    "chip_status_short": "Pre-Chipped Compatible Ready",
+    "chip_advisory": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play.",
+    "drum_replacement_rule": "Separate consumable unit (DR223CL Drum Set) \u2014 typically lasts 3 to 4 toner cycles",
+    "yield_tip": "Always choose the High-Yield (TN227BK/C/M/Y) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%.",
+    "install_steps": "Gently rock new toner cartridge side-to-side 5 times before removing orange protective seal; do not touch the green imaging drum roller.",
+    "checklist_summary": "1. Power on printer \u2192 2. Open front toner access door \u2192 3. Slide old toner out of drum unit \u2192 4. Remove protective shipping tab on new cartridge \u2192 5. Click firmly into drum and close cover.",
+    "faq_cartridge": "The Brother HL-L3230CDW uses TN227BK/C/M/Y (High-Yield) / TN223 (Color Laser) rated at approximately 3,000 pages at 5% ISO/IEC coverage.",
+    "faq_compatible": "Mature third-party smart chip support; compatible high-yield cartridges install plug-and-play. Auto-duplex color laser; compatible TN227 sets come pre-chipped for plug-and-play installation.",
+    "faq_drum": "Drum/Printhead architecture for the Brother HL-L3230CDW: DR223CL Drum Set. Separate consumable unit (DR223CL Drum Set) \u2014 typically lasts 3 to 4 toner cycles.",
+    "faq_yield": "A standard TN227BK/C/M/Y cycle on the Brother HL-L3230CDW delivers up to 3,000 pages. Always choose the High-Yield (TN227BK/C/M/Y) variant over starter/standard cartridges\u2014it fits the exact same slot while cutting cost per page by 35%\u201355%."
   }
 ]

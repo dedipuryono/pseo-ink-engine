@@ -3,17 +3,25 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import catalog from '../data/ink_catalog.json';
 
 export function getStaticPaths() {
-  return catalog.map((item) => ({
-    params: { slug: item.slug },
-    props: { item }
-  }));
+  return catalog.map((item) => ({ params: { slug: item.slug }, props: { item } }));
 }
 
 const { item } = Astro.props;
 const AMAZON_TAG = 'godedi-20';
-const amazonOemUrl = `https://www.amazon.com/s?k=${encodeURIComponent(item.brand + ' ' + item.clean_code + ' genuine')}&tag=${AMAZON_TAG}`;
-const amazonCompUrl = `https://www.amazon.com/s?k=${encodeURIComponent(item.amazon_query)}&tag=${AMAZON_TAG}`;
-const related = catalog.filter((c) => c.brand === item.brand && c.slug !== item.slug).slice(0, 4);
+const compatUrl = `https://www.amazon.com/s?k=${encodeURIComponent(item.brand + ' ' + item.clean_code + ' high yield replacement')}&tag=${AMAZON_TAG}`;
+const oemUrl = `https://www.amazon.com/s?k=${encodeURIComponent('Genuine ' + item.brand + ' ' + item.clean_code)}&tag=${AMAZON_TAG}`;
+const isThermal = item.tech.toLowerCase().includes('thermal') || item.tech.toLowerCase().includes('dye-sub');
+const secondLabel = isThermal ? `Check ${item.clean_code} Thermal Rolls / Media on Amazon →` : `Check ${item.drum_note.split('(')[0].trim()} on Amazon →`;
+const secondUrl = isThermal
+  ? `https://www.amazon.com/s?k=${encodeURIComponent(item.brand + ' ' + item.clean_code + ' labels paper')}&tag=${AMAZON_TAG}`
+  : `https://www.amazon.com/s?k=${encodeURIComponent(item.brand + ' ' + item.drum_note.split('(')[0].trim() + ' ' + item.model)}&tag=${AMAZON_TAG}`;
+const suppliesUrl = isThermal
+  ? `https://www.amazon.com/s?k=${encodeURIComponent('thermal printhead cleaning pen 4x6 labels')}&tag=${AMAZON_TAG}`
+  : `https://www.amazon.com/s?k=${encodeURIComponent('8.5x11 multipurpose printer copy paper ream')}&tag=${AMAZON_TAG}`;
+const suppliesLabel = isThermal ? 'Check Printhead Cleaning Kit & Labels on Amazon →' : 'Check Multipurpose Copy Paper & Supplies on Amazon →';
+
+const relatedBrand = catalog.filter((c) => c.brand === item.brand && c.slug !== item.slug).slice(0, 4);
+const sameCartridge = catalog.filter((c) => c.slug !== item.slug && c.clean_code === item.clean_code).slice(0, 4);
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -21,105 +29,201 @@ const faqSchema = {
   "mainEntity": [
     {
       "@type": "Question",
-      "name": `What toner or ink cartridge does the ${item.full_name} take?`,
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": `The ${item.full_name} uses ${item.oem_code} cartridges rated at ${item.page_yield.toLocaleString()} pages under ISO 5% coverage standards.`
-      }
+      "name": `What ink or toner cartridge does the ${item.full_name} use?`,
+      "acceptedAnswer": { "@type": "Answer", "text": item.faq_cartridge }
     },
     {
       "@type": "Question",
-      "name": `Can I use third-party compatible cartridges in the ${item.full_name}?`,
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": item.advisory
-      }
+      "name": `Can I use third-party or compatible cartridges in the ${item.full_name}?`,
+      "acceptedAnswer": { "@type": "Answer", "text": item.faq_compatible }
+    },
+    {
+      "@type": "Question",
+      "name": `Does the ${item.full_name} require a separate drum unit or printhead?`,
+      "acceptedAnswer": { "@type": "Answer", "text": item.faq_drum }
+    },
+    {
+      "@type": "Question",
+      "name": `How many pages does a ${item.clean_code} cartridge print?`,
+      "acceptedAnswer": { "@type": "Answer", "text": item.faq_yield }
     }
   ]
 };
 ---
 <BaseLayout
-  title={`${item.full_name} Toner & Ink Replacement (${item.clean_code} Compatibility & Yield) | InkMatrix`}
-  description={`Exact replacement cartridge guide for ${item.full_name} (${item.oem_code}). Verify ${item.page_yield.toLocaleString()}-page ISO yield, drum/maintenance specs, and firmware chip compatibility.`}
+  title={`${item.full_name} Ink & Toner Cartridge Replacement Guide (${item.clean_code}) | InkMatrix`}
+  description={`Verified replacement cartridge guide for the ${item.full_name}: OEM ${item.oem_code}, ${item.page_yield.toLocaleString()}-page ISO yield, ${item.drum_note}, and firmware chip rules.`}
   canonical={`https://ink.godedi.net/${item.slug}/`}
   schema={faqSchema}
 >
   <style>
-    .wrap { max-width: 880px; margin: 0 auto; padding: 28px 20px 20px; }
-    .crumb { font-size: 0.85rem; color: var(--muted); margin-bottom: 12px; }
-    .crumb a { color: var(--accent); text-decoration: none; }
-    h1 { font-size: clamp(1.55rem, 3vw, 2.1rem); margin: 0 0 12px; line-height: 1.25; }
-    .box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin: 20px 0; overflow-x: auto; }
-    table { width: 100%; border-collapse: collapse; margin-top: 8px; min-width: 520px; }
-    th, td { text-align: left; padding: 12px 10px; border-bottom: 1px solid var(--border); font-size: 0.95rem; }
-    th { color: var(--muted); font-weight: 600; }
-    .cta-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; margin: 22px 0 8px; }
-    .btn { display: block; text-align: center; padding: 14px 16px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 0.96rem; }
-    .btn-primary { background: var(--green); color: #052e16; }
-    .btn-primary:hover { filter: brightness(1.06); }
-    .btn-secondary { background: #1e293b; color: var(--text); border: 1px solid #334155; }
-    .btn-secondary:hover { border-color: var(--accent); }
-    .link-note { text-align: center; font-size: 0.78rem; color: var(--muted); margin: 0 0 20px; }
-    .warn { border-left: 4px solid var(--amber); background: rgba(245, 158, 11, 0.08); padding: 14px 16px; border-radius: 8px; margin: 20px 0; }
-    .rel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-top: 12px; }
-    .rel-card { background: var(--card); border: 1px solid var(--border); padding: 14px; border-radius: 10px; text-decoration: none; color: var(--text); font-size: 0.9rem; }
-    .rel-card:hover { border-color: var(--accent); }
+    .wrap { max-width:940px; margin:0 auto; padding:28px 20px 20px; --blue:#38bdf8; --amber:#f59e0b; }
+    .crumb { font-size:0.85rem; color:var(--muted); margin-bottom:12px; }
+    .crumb a { color:var(--blue); text-decoration:none; }
+    h1 { font-size:clamp(1.55rem,3vw,2.15rem); margin:0 0 12px; line-height:1.25; }
+    .quick-strip { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin:20px 0; }
+    .q-card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:14px; }
+    .q-label { font-size:0.75rem; text-transform:uppercase; letter-spacing:0.04em; color:var(--muted); margin-bottom:4px; }
+    .q-val { font-size:0.95rem; font-weight:700; color:var(--text); }
+    .box { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:20px; margin:20px 0; overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; margin-top:8px; min-width:560px; }
+    th, td { text-align:left; padding:12px 10px; border-bottom:1px solid var(--border); font-size:0.94rem; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+    .cta-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:12px; margin:22px 0 8px; }
+    .btn { display:flex; align-items:center; justify-content:center; text-align:center; padding:15px 16px; border-radius:10px; font-weight:700; text-decoration:none; font-size:0.94rem; }
+    .btn-primary { background:var(--green); color:#052e16; }
+    .btn-amber { background:var(--amber); color:#1c1917; }
+    .btn-secondary { background:#1e293b; color:var(--text); border:1px solid #334155; }
+    .btn:hover { filter:brightness(1.07); }
+    .link-note { text-align:center; font-size:0.78rem; color:var(--muted); margin:0 0 22px; }
+    .two-col { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:16px; margin:20px 0; }
+    .warn { border-left:4px solid var(--amber); background:rgba(245,158,11,0.08); padding:16px; border-radius:8px; }
+    .diy-box { border-left:4px solid var(--blue); background:rgba(56,189,248,0.08); padding:16px; border-radius:8px; }
+    .faq-item { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:16px 18px; margin-bottom:12px; }
+    .faq-q { font-weight:700; color:var(--text); margin:0 0 6px; font-size:0.98rem; }
+    .faq-a { color:var(--muted); margin:0; font-size:0.92rem; }
+    .rel-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(205px,1fr)); gap:12px; margin-top:12px; }
+    .rel-card { background:var(--card); border:1px solid var(--border); padding:14px; border-radius:10px; text-decoration:none; color:var(--text); font-size:0.9rem; }
+    .rel-card:hover { border-color:var(--blue); }
   </style>
 
   <div class="wrap">
-    <div class="crumb"><a href="/">Home</a> / {item.brand} / {item.model}</div>
-    <h1>{item.full_name} Toner & Ink Replacement Guide</h1>
-    <p style="color:#9ca3af;">Verified OEM part numbers, ISO/IEC 5% coverage page yield, firmware chip status, and supply options for the <strong>{item.full_name}</strong> ({item.tech}).</p>
+    <div class="crumb"><a href="/">Home</a> / {item.brand} / {item.full_name}</div>
+    <h1>{item.full_name} Ink & Toner Replacement Matrix ({item.clean_code})</h1>
+    <p style="color:#9ca3af;">Verified cartridge part numbers, ISO/IEC 5% page yield ratings, drum/printhead architecture, and firmware chip compatibility rules for the <strong>{item.full_name}</strong>.</p>
+
+    <div class="quick-strip">
+      <div class="q-card">
+        <div class="q-label">Primary Cartridge / Media</div>
+        <div class="q-val" style="color:#22c55e;">{item.clean_code}</div>
+      </div>
+      <div class="q-card">
+        <div class="q-label">ISO 5% Rated Yield</div>
+        <div class="q-val">{item.page_yield.toLocaleString()} Pages</div>
+      </div>
+      <div class="q-card">
+        <div class="q-label">Drum / Printhead</div>
+        <div class="q-val">{item.drum_note}</div>
+      </div>
+      <div class="q-card">
+        <div class="q-label">Chip / DRM Status</div>
+        <div class="q-val" style="color:#38bdf8;">{item.chip_status_short}</div>
+      </div>
+    </div>
 
     <div class="box">
-      <h2 style="margin-top:0;font-size:1.15rem;">Cartridge Specification & Yield Comparison</h2>
+      <h2 style="margin-top:0;font-size:1.15rem;">Complete Cartridge & Hardware Compatibility Table</h2>
       <table>
         <thead>
           <tr>
-            <th>Supply Tier</th>
-            <th>Cartridge Code</th>
-            <th>Rated ISO Yield</th>
-            <th>Cost Efficiency</th>
+            <th>Specification</th>
+            <th>Verified Part / Value</th>
+            <th>Technical & Yield Requirement</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td><strong>Third-Party Compatible</strong></td>
-            <td>{item.clean_code} (Chipped)</td>
-            <td>{item.page_yield.toLocaleString()} pages</td>
-            <td style="color:#22c55e;font-weight:700;">Budget High-Efficiency Tier</td>
+            <td><strong>OEM Cartridge / Media Series</strong></td>
+            <td style="color:#22c55e;font-weight:700;">{item.oem_code}</td>
+            <td>{item.tech}</td>
           </tr>
           <tr>
-            <td><strong>Original {item.brand} OEM</strong></td>
-            <td>{item.oem_code}</td>
-            <td>{item.page_yield.toLocaleString()} pages</td>
-            <td>Factory OEM Standard</td>
+            <td><strong>ISO/IEC Rated Page Yield</strong></td>
+            <td><strong>{item.page_yield.toLocaleString()} Pages</strong></td>
+            <td>Standard 5% page coverage benchmark</td>
+          </tr>
+          <tr>
+            <td><strong>Drum / Printhead System</strong></td>
+            <td><strong>{item.drum_note}</strong></td>
+            <td>{item.drum_replacement_rule}</td>
+          </tr>
+          <tr>
+            <td><strong>Chip & Firmware Lockout Status</strong></td>
+            <td colspan="2">{item.chip_advisory}</td>
+          </tr>
+          <tr>
+            <td><strong>High-Yield Buying Strategy</strong></td>
+            <td colspan="2">{item.yield_tip}</td>
+          </tr>
+          <tr>
+            <td><strong>Installation & Handling</strong></td>
+            <td colspan="2">{item.install_steps}</td>
+          </tr>
+          <tr>
+            <td><strong>Sealed Shelf Life & Storage</strong></td>
+            <td><strong>24–36 Months</strong></td>
+            <td>Store flat at 59°F–77°F (15°C–25°C) away from direct heat</td>
           </tr>
         </tbody>
       </table>
-      <p style="font-size:0.88rem;color:#9ca3af;margin-bottom:0;"><strong>Imaging / Maintenance Component:</strong> {item.drum_note}</p>
     </div>
 
-    <div class="cta-row">
-      <a class="btn btn-primary" href={amazonCompUrl} target="_blank" rel="nofollow sponsored noopener">
-        Check Compatible {item.clean_code} Options on Amazon →
+    <div class="cta-grid">
+      <a class="btn btn-primary" href={compatUrl} target="_blank" rel="nofollow sponsored noopener">
+        Check {item.clean_code} High-Yield Multipack on Amazon →
       </a>
-      <a class="btn btn-secondary" href={amazonOemUrl} target="_blank" rel="nofollow sponsored noopener">
-        Check Genuine {item.brand} {item.clean_code} OEM →
+      <a class="btn btn-amber" href={oemUrl} target="_blank" rel="nofollow sponsored noopener">
+        Check Genuine OEM {item.brand} {item.clean_code} on Amazon →
+      </a>
+      <a class="btn btn-secondary" href={secondUrl} target="_blank" rel="nofollow sponsored noopener">
+        {secondLabel}
+      </a>
+      <a class="btn btn-secondary" href={suppliesUrl} target="_blank" rel="nofollow sponsored noopener">
+        {suppliesLabel}
       </a>
     </div>
     <p class="link-note">Paid affiliate links — as an Amazon Associate, InkMatrix earns from qualifying purchases.</p>
 
-    <div class="warn">
-      <strong>Firmware & Chip Compatibility Advisory:</strong><br />
-      {item.advisory}
+    <div class="two-col">
+      <div class="warn">
+        <strong>Firmware & Chip Compatibility Advisory:</strong><br />
+        <span style="font-size:0.93rem;">{item.advisory}</span>
+      </div>
+      <div class="diy-box">
+        <strong>Quick Replacement Checklist:</strong><br />
+        <span style="font-size:0.93rem;">{item.checklist_summary}</span>
+      </div>
     </div>
 
-    {related.length > 0 && (
+    <section style="margin-top:32px;">
+      <h2 style="font-size:1.15rem;">Frequently Asked Questions — {item.full_name}</h2>
+      <div class="faq-item">
+        <p class="faq-q">What ink or toner cartridge does the {item.full_name} use?</p>
+        <p class="faq-a">{item.faq_cartridge}</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Can I use third-party or compatible cartridges in the {item.full_name}?</p>
+        <p class="faq-a">{item.faq_compatible}</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Does the {item.full_name} require a separate drum unit or printhead?</p>
+        <p class="faq-a">{item.faq_drum}</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">How many pages does a {item.clean_code} cartridge print?</p>
+        <p class="faq-a">{item.faq_yield}</p>
+      </div>
+    </section>
+
+    {sameCartridge.length > 0 && (
       <section style="margin-top:32px;">
+        <h2 style="font-size:1.1rem;">Other Printers Using {item.clean_code} Cartridges</h2>
+        <div class="rel-grid">
+          {sameCartridge.map((r) => (
+            <a class="rel-card" href={`/${r.slug}/`}>
+              <strong>{r.full_name}</strong><br />
+              <span style="color:#9ca3af;font-size:0.82rem;">{r.tech} • {r.page_yield.toLocaleString()} pgs</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    {relatedBrand.length > 0 && (
+      <section style="margin-top:26px;">
         <h2 style="font-size:1.1rem;">More {item.brand} Printer Cartridge Matrices</h2>
         <div class="rel-grid">
-          {related.map((r) => (
+          {relatedBrand.map((r) => (
             <a class="rel-card" href={`/${r.slug}/`}>
               <strong>{r.full_name}</strong><br />
               <span style="color:#9ca3af;font-size:0.82rem;">{r.clean_code} • {r.page_yield.toLocaleString()} pgs</span>
